@@ -564,3 +564,23 @@ yt-searchbox [aria-selected="true"] {
   background: #3d484d !important;
   color: #a7c080 !important;
 }
+
+/* yt-Everforest Dark Medium */
+:root,
+html[dark] {
+  color-scheme: dark !important;
+  --yt-spec-base-background: #2d353b !important;
+  --yt-spec-raised-background: #343f44 !important;
+  --yt-spec-menu-background: #343f44 !important;
+  --yt-spec-inverted-background: #d3c6aa !important;
+  --yt-spec-text-primary: #d3c6aa !important;
+  --yt-spec-text-secondary: #9da9a0 !important;
+  --yt-spec-text-disabled: #56635f !important;
+  --yt-spec-call-to-action: #a7c080 !important;
+  --yt-spec-icon-active: #d3c6aa !important;
+  --yt-spec-icon-inactive: #9da9a0 !important;
+  --yt-spec-brand-button-background: #a7c080 !important;
+  --yt-spec-brand-link-text: #83c092 !important;
+  --yt-spec-badge-chip-background: #343f44 !important;
+  --yt-spec-10-percent-layer: #d3c6aa1a !important;
+}
