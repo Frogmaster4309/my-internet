@@ -440,30 +440,78 @@ ytd-rich-item-renderer[is-in-first-column=""] {
   margin-left: calc(var(--ytd-rich-grid-item-margin) / 2) !important;
 }
 
-/* yt-Immersive search $ Smooth blur and zoom effect for searhbar */
-#page-manager,
-yt-searchbox {
-  transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.35) !important;
+/* yt-Immersive search $ Everforest searchbar */
+#masthead yt-searchbox {
+  --everforest-bg: #2d353b;
+  --everforest-raised: #343f44;
+  --everforest-border: #475569;
+  --everforest-fg: #d3c6aa;
+  --everforest-muted: #9da9a0;
+  --everforest-green: #a7c080;
+  position: relative;
+  transition: width 0.25s ease, transform 0.25s ease !important;
+}
+
+#masthead #container.ytd-searchbox,
+#masthead .ytSearchboxComponentInputBox,
+#masthead .ytSearchboxComponentInputBoxContainer,
+#masthead #search-input.ytd-searchbox {
+  background: #343f44 !important;
+  color: #d3c6aa !important;
+  border-color: #475569 !important;
+  box-shadow: none !important;
+}
+
+#masthead #container.ytd-searchbox {
+  border: 1px solid #475569 !important;
+  border-radius: 999px !important;
+  overflow: visible !important;
+}
+
+#masthead .ytSearchboxComponentInputBox {
+  border: 0 !important;
+  border-radius: 999px !important;
+}
+
+#masthead input,
+#masthead input::placeholder,
+#masthead .ytSearchboxComponentInputBoxPlaceholder {
+  color: #d3c6aa !important;
+  -webkit-text-fill-color: #d3c6aa !important;
+}
+
+#masthead input::placeholder,
+#masthead .ytSearchboxComponentInputBoxPlaceholder {
+  color: #9da9a0 !important;
+  -webkit-text-fill-color: #9da9a0 !important;
 }
 
 #masthead yt-searchbox:not(:has(.ytSearchboxComponentInputBoxHasFocus)) button[aria-label="Search"] {
   display: none !important;
 }
 
-yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) button[aria-label="Search"] {
+#masthead yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) button[aria-label="Search"] {
   display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #a7c080 !important;
+  color: #2d353b !important;
+  border: 0 !important;
+  border-radius: 0 999px 999px 0 !important;
 }
 
-.ytSearchboxComponentInputBox {
-  border-radius: 2em !important;
+#masthead yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) #container.ytd-searchbox {
+  background: #2d353b !important;
+  border-color: #a7c080 !important;
+  box-shadow: 0 8px 28px #1e2326cc, 0 0 0 1px #a7c08033 !important;
 }
 
-yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) {
+/* Keep the immersive search effect local while applying Everforest colors. */
+#masthead yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) {
   position: fixed !important;
   left: 50% !important;
   top: 20vh !important;
   transform: translateX(-50%) !important;
-
   height: 40px !important;
   width: min(600px, calc(100vw - 32px)) !important;
   max-width: calc(100vw - 32px) !important;
@@ -474,25 +522,6 @@ yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) {
     height: 60px !important;
     width: min(700px, calc(100vw - 32px)) !important;
     scale: 1.1 !important;
-  }
-
-  .ytSearchboxComponentInputBox,
-  #i0 {
-    background-color: #fffb !important;
-
-    @media (prefers-color-scheme: dark) {
-      background-color: #000b !important;
-    }
-
-    box-shadow: black 0 0 30px !important;
-  }
-
-  #i0 {
-    margin-top: 10px !important;
-
-    @media only screen and (min-width: 1400px) {
-      margin-top: 30px !important;
-    }
   }
 }
 
@@ -510,161 +539,28 @@ yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) {
   scale: 1.05 !important;
 }
 
-/* yt-Everforest Dark Medium */
-:root,
-html[dark] {
-  color-scheme: dark !important;
-  --yt-spec-base-background: #2d353b !important;
-  --yt-spec-raised-background: #343f44 !important;
-  --yt-spec-menu-background: #343f44 !important;
-  --yt-spec-inverted-background: #d3c6aa !important;
-  --yt-spec-text-primary: #d3c6aa !important;
-  --yt-spec-text-secondary: #9da9a0 !important;
-  --yt-spec-text-disabled: #56635f !important;
-  --yt-spec-call-to-action: #a7c080 !important;
-  --yt-spec-icon-active: #d3c6aa !important;
-  --yt-spec-icon-inactive: #9da9a0 !important;
-  --yt-spec-brand-button-background: #a7c080 !important;
-  --yt-spec-brand-link-text: #83c092 !important;
-  --yt-spec-badge-chip-background: #343f44 !important;
-  --yt-spec-10-percent-layer: #d3c6aa1a !important;
+/* Search suggestions and dropdown */
+ytd-searchbox [role="listbox"],
+yt-searchbox [role="listbox"],
+yt-searchbox tp-yt-iron-dropdown,
+ytd-searchbox tp-yt-iron-dropdown {
+  background: #343f44 !important;
+  color: #d3c6aa !important;
+  border: 1px solid #475569 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 12px 32px #1e2326cc !important;
 }
 
-/* yt-Addon : Viewstats */
-.card {
-  background: var(--yt-spec-badge-chip-background) !important;
+ytd-searchbox [role="option"],
+yt-searchbox [role="option"] {
+  color: #d3c6aa !important;
+  background: transparent !important;
 }
 
-.vs-btn {
-  background: var(--yt-spec-badge-chip-background) !important;
-  color: var(--yt-spec-text-primary-inverse) !important;
-  border-radius: 1em !important;
-  padding: 0.5em 1em !important;
-  margin: 0.5em !important;
-}
-
-/* yt-Addon : timed comments */
-.__youtube-timestamps__stamp {
-  scale: 1.5 !important;
-  opacity: 0.75;
-  border: black 1px solid;
-  border-radius: 1.5px !important;
-  transition: all 0.3s ease-in-out !important;
-  z-index: 10000000000000 !important;
-
-  &:hover {
-    opacity: 1;
-    background-color: #f34;
-  }
-}
-
-.__youtube-timestamps__preview-wrapper {
-  scale: 1.2 !important;
-  transform: translateX(16%) !important;
-  .__youtube-timestamps__preview {
-    border-radius: 1em !important;
-    backdrop-filter: blur(20px) !important;
-    background-color: #000000bb !important;
-    border: solid 2px gray !important;
-
-    .__youtube-timestamps__preview__avatar {
-      height: 2.5em !important;
-      width: 2.5em !important;
-      border-radius: 0.5em !important;
-    }
-
-    .__youtube-timestamps__preview__text-stamp {
-      background-color: #ffaaaa !important;
-      padding: 0.1em 0.3em !important;
-      border-radius: 0.5em !important;
-      color: #000 !important;
-    }
-
-    .__youtube-timestamps__preview__name,
-    .__youtube-timestamps__preview__text {
-      color: #ffffff !important;
-    }
-  }
-}
-
-#root > #app {
-  inset: 10px !important;
-  width: fit-content;
-  height: fit-content;
-}
-
-.comments-container {
-  div.wrapper {
-    border-radius: 1em !important;
-    backdrop-filter: blur(20px) !important;
-    background-color: #00000088 !important;
-    border: solid 1px #88888855 !important;
-    margin-bottom: 5px !important;
-  }
-
-  div.clickable-comment,
-  div.replies {
-    background-color: #00000077 !important;
-    backdrop-filter: blur(20px) !important;
-    padding: 1em !important;
-    margin-bottom: 1em !important;
-    border-radius: 1em !important;
-    max-width: 40em !important;
-    transition: all 0.4s ease-in-out !important;
-
-    .likes-and-replies {
-      opacity: 0.3 !important;
-    }
-  }
-}
-
-/* yt-YT TV $ YouTube TV player modifications */
-.ytLrWatchDefaultControlsBackground,
-ytlr-watch-metadata,
-.ytVirtualListItem:not(.ytVirtualListItemSelected) ytlr-comment-renderer,
-.ytLrChannelHeaderRendererMetadata,
-ytlr-surface-page::before {
-  background-color: #fff7 !important;
-  backdrop-filter: blur(15px) !important;
-
-  @media (prefers-color-scheme: dark) {
-    background-color: #0007 !important;
-  }
-}
-
-.ytLrWatchDefaultControlsBackground {
-  width: 80rem !important;
-  transform: translateX(-50%) !important;
-  left: 50% !important;
-  border-radius: 1em 1em 0 0 !important;
-}
-
-.ytLrAnimatedOverlayContainer,
-ytlr-compact-link-renderer {
-  background-color: transparent !important;
-  font-size: 0.7em !important;
-}
-
-/* yt-New player blur */
-.ytp-left-controls {
-  .ytp-play-button,
-  .ytp-volume-area,
-  .ytp-time-display.notranslate > span,
-  .ytp-chapter-container > button,
-  .ytp-prev-button,
-  .ytp-next-button {
-    backdrop-filter: blur(5px) !important;
-    background-color: #0001 !important;
-  }
-}
-
-.ytp-right-controls,
-.ytp-time-wrapper {
-  backdrop-filter: blur(5px) !important;
-  background-color: #0001 !important;
-}
-
-.ytp-popup {
-  backdrop-filter: blur(10px) !important;
-  background-color: #0007 !important;
+ytd-searchbox [role="option"]:hover,
+yt-searchbox [role="option"]:hover,
+ytd-searchbox [aria-selected="true"],
+yt-searchbox [aria-selected="true"] {
+  background: #3d484d !important;
+  color: #a7c080 !important;
 }
