@@ -446,8 +446,12 @@ yt-searchbox {
   transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.35) !important;
 }
 
-#masthead yt-searchbox button[aria-label="Search"] {
+#masthead yt-searchbox:not(:has(.ytSearchboxComponentInputBoxHasFocus)) button[aria-label="Search"] {
   display: none !important;
+}
+
+yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) button[aria-label="Search"] {
+  display: flex !important;
 }
 
 .ytSearchboxComponentInputBox {
@@ -455,17 +459,20 @@ yt-searchbox {
 }
 
 yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) {
-  position: relative !important;
-  left: 0vw !important;
-  top: -30vh !important;
+  position: fixed !important;
+  left: 50% !important;
+  top: 20vh !important;
+  transform: translateX(-50%) !important;
 
   height: 40px !important;
-  max-width: 600px !important;
+  width: min(600px, calc(100vw - 32px)) !important;
+  max-width: calc(100vw - 32px) !important;
   scale: 1 !important;
+  z-index: 2202 !important;
 
   @media only screen and (min-width: 1400px) {
     height: 60px !important;
-    max-width: 700px !important;
+    width: min(700px, calc(100vw - 32px)) !important;
     scale: 1.1 !important;
   }
 
@@ -501,6 +508,26 @@ yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) {
 #content:has(.ytSearchboxComponentInputBoxHasFocus) #page-manager {
   filter: blur(20px) !important;
   scale: 1.05 !important;
+}
+
+/* yt-Everforest Dark Medium */
+:root,
+html[dark] {
+  color-scheme: dark !important;
+  --yt-spec-base-background: #2d353b !important;
+  --yt-spec-raised-background: #343f44 !important;
+  --yt-spec-menu-background: #343f44 !important;
+  --yt-spec-inverted-background: #d3c6aa !important;
+  --yt-spec-text-primary: #d3c6aa !important;
+  --yt-spec-text-secondary: #9da9a0 !important;
+  --yt-spec-text-disabled: #56635f !important;
+  --yt-spec-call-to-action: #a7c080 !important;
+  --yt-spec-icon-active: #d3c6aa !important;
+  --yt-spec-icon-inactive: #9da9a0 !important;
+  --yt-spec-brand-button-background: #a7c080 !important;
+  --yt-spec-brand-link-text: #83c092 !important;
+  --yt-spec-badge-chip-background: #343f44 !important;
+  --yt-spec-10-percent-layer: #d3c6aa1a !important;
 }
 
 /* yt-Addon : Viewstats */
