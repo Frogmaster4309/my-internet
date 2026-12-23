@@ -506,7 +506,7 @@ ytd-rich-item-renderer[is-in-first-column=""] {
   box-shadow: 0 8px 28px #1e2326cc, 0 0 0 1px #a7c08033 !important;
 }
 
-/* Keep the immersive search effect local while applying Everforest colors. */
+/* @Keep the immersive search effect local while applying Everforest colors. */
 #masthead yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) {
   position: fixed !important;
   left: 50% !important;
