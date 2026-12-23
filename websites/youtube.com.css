@@ -163,8 +163,8 @@ ytd-two-column-browse-results-renderer[page-subtype="playlist"] {
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
-  background-color: var(--yt-spec-text-primary-inverse) !important;
-  color: var(--yt-live-chat-text-input-field-placeholder-color) !important;
+  background-color: #2d353b !important;
+  color: #d3c6aa !important;
 }
 
 /* yt-no voice search */
@@ -457,8 +457,8 @@ yt-searchbox {
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
-  background: #a7c080 !important;
-  color: #2d353b !important;
+  background: #2d353b !important;
+  color: #d3c6aa !important;
   border: 0 !important;
 }
 
