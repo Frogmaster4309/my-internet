@@ -452,6 +452,8 @@ yt-searchbox {
 
 #masthead yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) button[aria-label="Search"] {
   display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
   background: #a7c080 !important;
   color: #2d353b !important;
   border: 0 !important;
@@ -467,7 +469,8 @@ yt-searchbox {
 #masthead #search-input.ytd-searchbox {
   background: #2d353b !important;
   color: #d3c6aa !important;
-  border-color: #475569 !important;
+  border: 1px solid #a7c080 !important;
+  box-sizing: border-box !important;
 }
 
 #masthead input,
