@@ -160,6 +160,9 @@ ytd-two-column-browse-results-renderer[page-subtype="playlist"] {
 }
 
 .ytSearchboxComponentSearchButton {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
   background-color: var(--yt-spec-text-primary-inverse) !important;
   color: var(--yt-live-chat-text-input-field-placeholder-color) !important;
 }
@@ -496,6 +499,9 @@ yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) {
   max-width: calc(100vw - 32px) !important;
   scale: 1 !important;
   z-index: 2202 !important;
+  outline: 2px solid #a7c080 !important;
+  outline-offset: 2px !important;
+  border-radius: 2em !important;
 
   @media only screen and (min-width: 1400px) {
     height: 60px !important;
