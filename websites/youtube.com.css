@@ -440,16 +440,25 @@ ytd-rich-item-renderer[is-in-first-column=""] {
   margin-left: calc(var(--ytd-rich-grid-item-margin) / 2) !important;
 }
 
-/* yt-Immersive search $ Everforest searchbar */
-#masthead yt-searchbox {
-  --everforest-bg: #2d353b;
-  --everforest-raised: #343f44;
-  --everforest-border: #475569;
-  --everforest-fg: #d3c6aa;
-  --everforest-muted: #9da9a0;
-  --everforest-green: #a7c080;
-  position: relative;
-  transition: width 0.25s ease, transform 0.25s ease !important;
+/* yt-Immersive search $ Smooth Everforest searchbar */
+#page-manager,
+yt-searchbox {
+  transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.35) !important;
+}
+
+#masthead yt-searchbox:not(:has(.ytSearchboxComponentInputBoxHasFocus)) button[aria-label="Search"] {
+  display: none !important;
+}
+
+#masthead yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) button[aria-label="Search"] {
+  display: flex !important;
+  background: #a7c080 !important;
+  color: #2d353b !important;
+  border: 0 !important;
+}
+
+.ytSearchboxComponentInputBox {
+  border-radius: 2em !important;
 }
 
 #masthead #container.ytd-searchbox,
@@ -459,18 +468,6 @@ ytd-rich-item-renderer[is-in-first-column=""] {
   background: #343f44 !important;
   color: #d3c6aa !important;
   border-color: #475569 !important;
-  box-shadow: none !important;
-}
-
-#masthead #container.ytd-searchbox {
-  border: 1px solid #475569 !important;
-  border-radius: 999px !important;
-  overflow: visible !important;
-}
-
-#masthead .ytSearchboxComponentInputBox {
-  border: 0 !important;
-  border-radius: 999px !important;
 }
 
 #masthead input,
@@ -486,32 +483,12 @@ ytd-rich-item-renderer[is-in-first-column=""] {
   -webkit-text-fill-color: #9da9a0 !important;
 }
 
-#masthead yt-searchbox:not(:has(.ytSearchboxComponentInputBoxHasFocus)) button[aria-label="Search"] {
-  display: none !important;
-}
-
-#masthead yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) button[aria-label="Search"] {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  background: #a7c080 !important;
-  color: #2d353b !important;
-  border: 0 !important;
-  border-radius: 0 999px 999px 0 !important;
-}
-
-#masthead yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) #container.ytd-searchbox {
-  background: #2d353b !important;
-  border-color: #a7c080 !important;
-  box-shadow: 0 8px 28px #1e2326cc, 0 0 0 1px #a7c08033 !important;
-}
-
-/* @Keep the immersive search effect local while applying Everforest colors. */
-#masthead yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) {
+yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) {
   position: fixed !important;
   left: 50% !important;
   top: 20vh !important;
   transform: translateX(-50%) !important;
+
   height: 40px !important;
   width: min(600px, calc(100vw - 32px)) !important;
   max-width: calc(100vw - 32px) !important;
@@ -522,6 +499,20 @@ ytd-rich-item-renderer[is-in-first-column=""] {
     height: 60px !important;
     width: min(700px, calc(100vw - 32px)) !important;
     scale: 1.1 !important;
+  }
+
+  .ytSearchboxComponentInputBox,
+  #i0 {
+    background-color: #343f44 !important;
+    box-shadow: 0 8px 30px #1e2326cc !important;
+  }
+
+  #i0 {
+    margin-top: 10px !important;
+
+    @media only screen and (min-width: 1400px) {
+      margin-top: 30px !important;
+    }
   }
 }
 
