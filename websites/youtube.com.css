@@ -160,11 +160,7 @@ ytd-two-column-browse-results-renderer[page-subtype="playlist"] {
 }
 
 .ytSearchboxComponentSearchButton {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  background-color: #2d353b !important;
-  color: #d3c6aa !important;
+  display: none !important;
 }
 
 /* yt-no voice search */
@@ -454,12 +450,7 @@ yt-searchbox {
 }
 
 #masthead yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) button[aria-label="Search"] {
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  background: #2d353b !important;
-  color: #d3c6aa !important;
-  border: 0 !important;
+  display: none !important;
 }
 
 .ytSearchboxComponentInputBox {
