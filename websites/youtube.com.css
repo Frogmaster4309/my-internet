@@ -465,7 +465,7 @@ yt-searchbox {
 #masthead .ytSearchboxComponentInputBox,
 #masthead .ytSearchboxComponentInputBoxContainer,
 #masthead #search-input.ytd-searchbox {
-  background: #343f44 !important;
+  background: #2d353b !important;
   color: #d3c6aa !important;
   border-color: #475569 !important;
 }
@@ -488,7 +488,6 @@ yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) {
   left: 50% !important;
   top: 20vh !important;
   transform: translateX(-50%) !important;
-
   height: 40px !important;
   width: min(600px, calc(100vw - 32px)) !important;
   max-width: calc(100vw - 32px) !important;
@@ -503,7 +502,7 @@ yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) {
 
   .ytSearchboxComponentInputBox,
   #i0 {
-    background-color: #343f44 !important;
+    background-color: #2d353b !important;
     box-shadow: 0 8px 30px #1e2326cc !important;
   }
 
@@ -528,50 +527,4 @@ yt-searchbox:has(.ytSearchboxComponentInputBoxHasFocus) {
 #content:has(.ytSearchboxComponentInputBoxHasFocus) #page-manager {
   filter: blur(20px) !important;
   scale: 1.05 !important;
-}
-
-/* Search suggestions and dropdown */
-ytd-searchbox [role="listbox"],
-yt-searchbox [role="listbox"],
-yt-searchbox tp-yt-iron-dropdown,
-ytd-searchbox tp-yt-iron-dropdown {
-  background: #343f44 !important;
-  color: #d3c6aa !important;
-  border: 1px solid #475569 !important;
-  border-radius: 12px !important;
-  box-shadow: 0 12px 32px #1e2326cc !important;
-}
-
-ytd-searchbox [role="option"],
-yt-searchbox [role="option"] {
-  color: #d3c6aa !important;
-  background: transparent !important;
-}
-
-ytd-searchbox [role="option"]:hover,
-yt-searchbox [role="option"]:hover,
-ytd-searchbox [aria-selected="true"],
-yt-searchbox [aria-selected="true"] {
-  background: #3d484d !important;
-  color: #a7c080 !important;
-}
-
-/* yt-Everforest Dark Medium */
-:root,
-html[dark] {
-  color-scheme: dark !important;
-  --yt-spec-base-background: #2d353b !important;
-  --yt-spec-raised-background: #343f44 !important;
-  --yt-spec-menu-background: #343f44 !important;
-  --yt-spec-inverted-background: #d3c6aa !important;
-  --yt-spec-text-primary: #d3c6aa !important;
-  --yt-spec-text-secondary: #9da9a0 !important;
-  --yt-spec-text-disabled: #56635f !important;
-  --yt-spec-call-to-action: #a7c080 !important;
-  --yt-spec-icon-active: #d3c6aa !important;
-  --yt-spec-icon-inactive: #9da9a0 !important;
-  --yt-spec-brand-button-background: #a7c080 !important;
-  --yt-spec-brand-link-text: #83c092 !important;
-  --yt-spec-badge-chip-background: #343f44 !important;
-  --yt-spec-10-percent-layer: #d3c6aa1a !important;
 }
