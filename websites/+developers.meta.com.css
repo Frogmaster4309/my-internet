@@ -237,3 +237,172 @@ footer,
 [class*="Footer"] {
   display: none !important;
 }
+
+/* everforest-dashboard-surfaces */
+body,
+html,
+#root,
+#__next,
+[role="main"],
+main,
+main > div,
+main section,
+aside,
+nav {
+  background: var(--everforest-bg-dim) !important;
+}
+
+header,
+header > div,
+nav,
+nav > div,
+aside,
+aside > div,
+[role="navigation"],
+[role="complementary"] {
+  background: rgba(35, 42, 46, 0.96) !important;
+  border-color: var(--everforest-border) !important;
+}
+
+/* everforest-dashboard-panels */
+section,
+article,
+[role="rowgroup"],
+[role="table"],
+table,
+thead,
+tbody,
+[class*="table"],
+[class*="Table"],
+[class*="container"],
+[class*="Container"] {
+  background: var(--everforest-bg0) !important;
+  color: var(--everforest-fg) !important;
+  border-color: var(--everforest-border) !important;
+}
+
+tr,
+[role="row"] {
+  background: var(--everforest-bg0) !important;
+  border-bottom: 1px solid var(--everforest-border) !important;
+}
+
+tr:nth-child(even),
+[role="row"]:nth-child(even) {
+  background: var(--everforest-bg1) !important;
+}
+
+tr:hover,
+[role="row"]:hover,
+[class*="row"]:hover {
+  background: var(--everforest-bg2) !important;
+}
+
+th,
+[role="columnheader"] {
+  background: var(--everforest-bg-dim) !important;
+  color: var(--everforest-yellow) !important;
+  font-weight: 700 !important;
+  border-bottom: 1px solid var(--everforest-bg5) !important;
+}
+
+td,
+[role="cell"] {
+  color: var(--everforest-fg) !important;
+  border-color: var(--everforest-border) !important;
+}
+
+/* everforest-dashboard-navigation */
+a,
+[role="link"],
+nav button,
+nav [role="button"] {
+  color: var(--everforest-fg) !important;
+}
+
+nav [aria-current="page"],
+nav [aria-selected="true"],
+nav [data-selected="true"],
+nav [class*="active"],
+nav [class*="selected"],
+[aria-current="page"] {
+  background: rgba(167, 192, 128, 0.16) !important;
+  color: var(--everforest-green) !important;
+  border-left: 3px solid var(--everforest-green) !important;
+  border-radius: 6px !important;
+}
+
+/* everforest-dashboard-buttons-and-fields */
+button,
+[role="button"],
+input,
+textarea,
+select {
+  background: var(--everforest-bg1) !important;
+  color: var(--everforest-fg) !important;
+  border: 1px solid var(--everforest-bg5) !important;
+}
+
+button:hover,
+[role="button"]:hover {
+  background: var(--everforest-bg3) !important;
+  color: var(--everforest-aqua) !important;
+  border-color: var(--everforest-aqua) !important;
+}
+
+button[class*="primary"],
+button[type="submit"],
+[role="button"][class*="primary"] {
+  background: var(--everforest-green) !important;
+  color: var(--everforest-bg-dim) !important;
+  border-color: var(--everforest-green) !important;
+}
+
+/* everforest-dashboard-statuses */
+[class*="success"],
+[class*="Success"],
+[aria-label*="Complete" i],
+[aria-label*="complete" i] {
+  color: var(--everforest-green) !important;
+  background: rgba(167, 192, 128, 0.10) !important;
+}
+
+[class*="warning"],
+[class*="Warning"] {
+  color: var(--everforest-yellow) !important;
+  background: rgba(219, 188, 127, 0.10) !important;
+}
+
+[class*="error"],
+[class*="Error"],
+[class*="danger"],
+[class*="Danger"] {
+  color: var(--everforest-red) !important;
+  background: rgba(230, 126, 128, 0.10) !important;
+}
+
+[class*="blue"],
+[class*="Blue"] {
+  color: var(--everforest-aqua) !important;
+}
+
+/* everforest-dashboard-icons-and-dividers */
+svg {
+  color: var(--everforest-grey2) !important;
+}
+
+button svg,
+a svg,
+[role="button"] svg {
+  fill: currentColor !important;
+}
+
+hr,
+[role="separator"] {
+  border-color: var(--everforest-border) !important;
+  background: var(--everforest-border) !important;
+}
+
+::selection {
+  background: rgba(167, 192, 128, 0.38) !important;
+}
