@@ -1,0 +1,239 @@
+/* transparency $ Everforest dark-medium transparent layout */
+:root {
+  --everforest-bg-dim: #232a2e !important;
+  --everforest-bg0: #2d353b !important;
+  --everforest-bg1: #343f44 !important;
+  --everforest-bg2: #3d484d !important;
+  --everforest-bg3: #475258 !important;
+  --everforest-bg4: #4f5b58 !important;
+  --everforest-bg5: #56635f !important;
+  --everforest-fg: #d3c6aa !important;
+  --everforest-grey0: #7a8478 !important;
+  --everforest-grey1: #859289 !important;
+  --everforest-grey2: #9da9a0 !important;
+  --everforest-red: #e67e80 !important;
+  --everforest-orange: #e69875 !important;
+  --everforest-yellow: #dbbc7f !important;
+  --everforest-green: #a7c080 !important;
+  --everforest-aqua: #83c092 !important;
+  --everforest-blue: #7fbbb3 !important;
+  --everforest-purple: #d699b9 !important;
+  --everforest-surface: rgba(52, 63, 68, 0.88) !important;
+  --everforest-border: rgba(157, 169, 160, 0.18) !important;
+}
+
+html,
+body,
+nav,
+header,
+footer,
+main,
+section,
+#main,
+#root,
+#__next,
+.app,
+.app-root,
+.sidebar,
+.side-bar,
+[class*="Header"],
+[class*="Footer"],
+[class*="Sidebar"],
+[class*="Layout"],
+[class*="Navigation"],
+[class*="background"] {
+  background-color: transparent !important;
+  background-image: none !important;
+  background: none !important;
+  border-color: var(--everforest-border) !important;
+  box-shadow: none !important;
+}
+
+html,
+body {
+  background: var(--everforest-bg-dim) !important;
+  color: var(--everforest-fg) !important;
+}
+
+/* everforest-darkreader */
+:root {
+  --darkreader-background-ffffff: transparent !important;
+  --darkreader-background-f8f9fa: transparent !important;
+  --darkreader-text-000000: var(--everforest-fg) !important;
+}
+
+/* everforest-text */
+body,
+p,
+span,
+label,
+li,
+dt,
+dd,
+small {
+  color: var(--everforest-fg) !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+strong,
+b {
+  color: var(--everforest-fg) !important;
+}
+
+/* everforest-links */
+a,
+[role="link"] {
+  color: var(--everforest-blue) !important;
+}
+
+a:hover,
+[role="link"]:hover {
+  color: var(--everforest-aqua) !important;
+}
+
+/* everforest-controls */
+button,
+[role="button"],
+input,
+textarea,
+select {
+  color: var(--everforest-fg) !important;
+  border-color: var(--everforest-bg5) !important;
+  border-radius: 8px !important;
+}
+
+button,
+[role="button"] {
+  background: var(--everforest-bg1) !important;
+}
+
+button:hover,
+[role="button"]:hover {
+  background: var(--everforest-bg2) !important;
+  border-color: var(--everforest-aqua) !important;
+}
+
+button[class*="primary"],
+button[data-variant="primary"],
+button[type="submit"],
+[class*="primary"]:is(button) {
+  background: var(--everforest-green) !important;
+  border: 1px solid var(--everforest-green) !important;
+  color: var(--everforest-bg-dim) !important;
+  font-weight: 700 !important;
+}
+
+input,
+textarea,
+select {
+  background: var(--everforest-bg0) !important;
+  border: 1px solid var(--everforest-bg5) !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--everforest-aqua) !important;
+  outline: 1px solid var(--everforest-aqua) !important;
+  box-shadow: 0 0 0 3px rgba(131, 192, 146, 0.12) !important;
+}
+
+::placeholder {
+  color: var(--everforest-grey1) !important;
+}
+
+/* everforest-status */
+.success,
+[aria-label*="success" i],
+[class*="success"] {
+  color: var(--everforest-green) !important;
+}
+
+.warning,
+[aria-label*="warning" i],
+[class*="warning"] {
+  color: var(--everforest-yellow) !important;
+}
+
+.error,
+.danger,
+[aria-label*="error" i],
+[class*="error"],
+[class*="danger"] {
+  color: var(--everforest-red) !important;
+}
+
+/* everforest-glass surfaces */
+[class*="Card"],
+[class*="card"],
+[class*="Modal"],
+[class*="modal"],
+[class*="Popover"],
+[class*="popover"],
+[class*="Menu"],
+[class*="menu"],
+[class*="Panel"],
+[class*="panel"],
+[class*="Dropdown"],
+[class*="dropdown"] {
+  background: var(--everforest-surface) !important;
+  color: var(--everforest-fg) !important;
+  border: 1px solid var(--everforest-border) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 12px 34px rgba(35, 42, 46, 0.32) !important;
+  backdrop-filter: blur(18px) saturate(140%) !important;
+}
+
+table,
+tr,
+th,
+td {
+  background: transparent !important;
+  color: var(--everforest-fg) !important;
+  border-color: var(--everforest-border) !important;
+}
+
+tr:hover,
+[class*="row"]:hover {
+  background: rgba(131, 192, 146, 0.08) !important;
+}
+
+/* everforest-selection */
+::selection {
+  background: rgba(127, 187, 179, 0.38) !important;
+  color: var(--everforest-fg) !important;
+}
+
+/* everforest-scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--everforest-bg5) var(--everforest-bg-dim);
+}
+
+::-webkit-scrollbar {
+  width: 10px !important;
+  height: 10px !important;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--everforest-bg-dim) !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--everforest-bg5) !important;
+  border: 2px solid var(--everforest-bg-dim) !important;
+  border-radius: 999px !important;
+}
+
+/* everforest-no footer */
+footer,
+.Footer,
+#footer,
+[class*="Footer"] {
+  display: none !important;
+}
