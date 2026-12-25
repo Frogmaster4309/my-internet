@@ -817,24 +817,57 @@ td:nth-child(2) [style*="56635" i],
   box-shadow: none !important;
 }
 
-/* everforest-main-background */
+/* everforest-final-build-table-cleanup */
+/* Build/code columns: remove every visual surface while preserving layout. */
+td:nth-child(1),
+td:nth-child(2),
+[role="cell"]:nth-child(1),
+[role="cell"]:nth-child(2) {
+  border: none !important;
+  border-color: transparent !important;
+  border-width: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+td:nth-child(1) *,
+td:nth-child(2) *,
+[role="cell"]:nth-child(1) *,
+[role="cell"]:nth-child(2) * {
+  border: none !important;
+  border-color: transparent !important;
+  border-width: 0 !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+/* everforest-final-main-canvas */
+html,
 body,
 body._9l9u,
-html,
+body._9l9u[style],
+[id^="mount_"],
+[id^="mount_"] > div,
 main,
 main > div,
 main section,
 [role="main"] {
   background: #2d353b !important;
   background-color: #2d353b !important;
+  background-image: none !important;
 }
 
-/* Keep the dashboard chrome slightly darker, as separate Everforest layers. */
-nav,
-nav > div,
-aside,
-aside > div,
-[aria-label="Left nav sidebar section"] {
-  background: #232a2e !important;
-  background-color: #232a2e !important;
+/* Meta's dashboard content column observed in the live layout. */
+[class*="x78zum5"][class*="xdt5ytf"],
+[class*="x5jzwa4"][class*="xjwep3j"] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
 }
