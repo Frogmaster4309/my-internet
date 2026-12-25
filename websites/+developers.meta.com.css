@@ -1,110 +1,105 @@
-/* transparency $ Everforest dark-medium transparent layout */
+/* everforest-clean-cascade */
 :root {
-  --everforest-bg-dim: #232a2e !important;
-  --everforest-bg0: #2d353b !important;
-  --everforest-bg1: #343f44 !important;
-  --everforest-bg2: #3d484d !important;
-  --everforest-bg3: #475258 !important;
-  --everforest-bg4: #4f5b58 !important;
-  --everforest-bg5: #56635f !important;
-  --everforest-fg: #d3c6aa !important;
-  --everforest-grey0: #7a8478 !important;
-  --everforest-grey1: #859289 !important;
-  --everforest-grey2: #9da9a0 !important;
-  --everforest-red: #e67e80 !important;
-  --everforest-orange: #e69875 !important;
-  --everforest-yellow: #dbbc7f !important;
+  --everforest-canvas: #2d353b !important;
+  --everforest-sidebar: #232a2e !important;
+  --everforest-surface: #343f44 !important;
+  --everforest-surface-hover: #3d484d !important;
+  --everforest-text: #d3c6aa !important;
+  --everforest-muted: #9da9a0 !important;
+  --everforest-border-color: rgba(157, 169, 160, 0.14) !important;
   --everforest-green: #a7c080 !important;
   --everforest-aqua: #83c092 !important;
-  --everforest-blue: #7fbbb3 !important;
-  --everforest-purple: #d699b9 !important;
-  --everforest-surface: rgba(52, 63, 68, 0.88) !important;
-  --everforest-border: rgba(157, 169, 160, 0.18) !important;
+  --everforest-yellow: #dbbc7f !important;
 }
 
-/* everforest-deep-palette */
-:root {
-  --ef-bg-dim: #232a2e !important;
-  --ef-bg0: #2d353b !important;
-  --ef-bg1: #343f44 !important;
-  --ef-bg2: #3d484d !important;
-  --ef-bg3: #475258 !important;
-  --ef-bg4: #4f5b58 !important;
-  --ef-bg5: #56635f !important;
-  --ef-fg: #d3c6aa !important;
-  --ef-grey0: #7a8478 !important;
-  --ef-grey1: #859289 !important;
-  --ef-grey2: #9da9a0 !important;
-  --ef-red: #e67e80 !important;
-  --ef-orange: #e69875 !important;
-  --ef-yellow: #dbbc7f !important;
-  --ef-green: #a7c080 !important;
-  --ef-aqua: #83c092 !important;
-  --ef-blue: #7fbbb3 !important;
-  --ef-purple: #d699b9 !important;
-}
-
-/* everforest-deep-chrome */
+/* Main application canvas and header chrome */
+html,
 body,
 body._9l9u,
-html {
-  background:
-    radial-gradient(circle at 82% 8%, rgba(131, 192, 146, 0.055), transparent 28rem),
-    radial-gradient(circle at 12% 92%, rgba(167, 192, 128, 0.035), transparent 30rem),
-    var(--ef-bg-dim) !important;
-  background-color: var(--ef-bg-dim) !important;
-  background-image:
-    radial-gradient(circle at 82% 8%, rgba(131, 192, 146, 0.055), transparent 28rem),
-    radial-gradient(circle at 12% 92%, rgba(167, 192, 128, 0.035), transparent 30rem) !important;
-  color: var(--ef-fg) !important;
+body._9l9u[style],
+#root,
+#__next,
+main,
+main > div,
+main section,
+[role="main"] {
+  background: var(--everforest-canvas) !important;
+  background-color: var(--everforest-canvas) !important;
+  background-image: none !important;
+  color: var(--everforest-text) !important;
 }
 
 header,
+header > div,
 nav,
+av,
 nav > div,
 nav [role="list"],
 aside,
 aside > div,
 [aria-label="Left nav sidebar section"] {
-  background: rgba(35, 42, 46, 0.96) !important;
-  background-color: rgba(35, 42, 46, 0.96) !important;
-  border-color: rgba(157, 169, 160, 0.14) !important;
+  background: var(--everforest-sidebar) !important;
+  background-color: var(--everforest-sidebar) !important;
+  background-image: none !important;
+  border-color: var(--everforest-border-color) !important;
 }
 
-/* everforest-deep-panels */
+/* Tables and cards */
+section,
+article,
 [role="article"],
 [role="dialog"],
-[role="menu"],
-[role="listbox"],
-[class*="Card"],
-[class*="card"],
-[class*="Modal"],
-[class*="modal"],
-[class*="Panel"],
-[class*="panel"] {
-  background:
-    linear-gradient(145deg, rgba(71, 82, 88, 0.26), rgba(52, 63, 68, 0.62)),
-    var(--ef-bg1) !important;
-  background-color: var(--ef-bg1) !important;
-  border: 1px solid rgba(157, 169, 160, 0.18) !important;
-  border-radius: 12px !important;
-  box-shadow:
-    0 14px 34px rgba(35, 42, 46, 0.28),
-    inset 0 1px 0 rgba(211, 198, 170, 0.025) !important;
+[role="table"],
+[role="rowgroup"],
+table,
+thead,
+tbody {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  color: var(--everforest-text) !important;
+  border-color: var(--everforest-border-color) !important;
 }
 
-/* everforest-deep-text */
+tr,
+[role="row"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border-bottom: 1px solid rgba(157, 169, 160, 0.10) !important;
+}
+
+tr:nth-child(even),
+[role="row"]:nth-child(even) {
+  background: rgba(52, 63, 68, 0.18) !important;
+  background-color: rgba(52, 63, 68, 0.18) !important;
+}
+
+tr:hover,
+[role="row"]:hover {
+  background: rgba(131, 192, 146, 0.06) !important;
+  background-color: rgba(131, 192, 146, 0.06) !important;
+}
+
+th,
+[role="columnheader"] {
+  background: var(--everforest-canvas) !important;
+  background-color: var(--everforest-canvas) !important;
+  color: var(--everforest-muted) !important;
+  border-bottom: 1px solid var(--everforest-border-color) !important;
+}
+
+/* Clean text hierarchy */
 p,
-span,
 label,
 li,
 dt,
 dd,
 small,
-body,
+span,
 td,
 [role="cell"] {
-  color: var(--ef-fg) !important;
+  color: var(--everforest-text) !important;
 }
 
 h1,
@@ -115,759 +110,124 @@ h5,
 h6,
 strong,
 b {
-  color: var(--ef-fg) !important;
-  text-shadow: 0 1px rgba(35, 42, 46, 0.7);
+  color: var(--everforest-text) !important;
 }
 
-/* everforest-deep-links */
+/* Navigation and links */
 a,
 [role="link"] {
-  color: var(--ef-aqua) !important;
+  color: var(--everforest-aqua) !important;
 }
 
 a:hover,
 [role="link"]:hover {
-  color: var(--ef-green) !important;
-}
-
-/* everforest-deep-navigation */
-nav [aria-current="page"],
-nav [aria-selected="true"],
-nav [data-selected="true"],
-nav [class*="active"],
-nav [class*="selected"],
-[aria-current="page"] {
-  background:
-    linear-gradient(90deg, rgba(167, 192, 128, 0.19), rgba(131, 192, 146, 0.07)) !important;
-  background-color: rgba(167, 192, 128, 0.12) !important;
-  color: var(--ef-green) !important;
-  border-left: 3px solid var(--ef-green) !important;
-  border-radius: 8px !important;
-  box-shadow: inset 0 0 18px rgba(167, 192, 128, 0.025) !important;
-}
-
-nav [aria-current="page"] *,
-nav [aria-selected="true"] * {
-  color: var(--ef-fg) !important;
-}
-
-/* everforest-deep-table */
-table,
-thead,
-tbody,
-[role="table"],
-[role="rowgroup"] {
-  background: transparent !important;
-  background-color: transparent !important;
-  border-color: rgba(157, 169, 160, 0.12) !important;
-}
-
-tr,
-[role="row"] {
-  background: rgba(52, 63, 68, 0.10) !important;
-  background-color: rgba(52, 63, 68, 0.10) !important;
-  border-bottom: 1px solid rgba(157, 169, 160, 0.10) !important;
-}
-
-tr:nth-child(even),
-[role="row"]:nth-child(even) {
-  background: rgba(52, 63, 68, 0.24) !important;
-  background-color: rgba(52, 63, 68, 0.24) !important;
-}
-
-tr:hover,
-[role="row"]:hover {
-  background: rgba(131, 192, 146, 0.065) !important;
-  background-color: rgba(131, 192, 146, 0.065) !important;
-}
-
-th,
-[role="columnheader"] {
-  background: rgba(35, 42, 46, 0.92) !important;
-  background-color: rgba(35, 42, 46, 0.92) !important;
-  color: var(--ef-grey2) !important;
-  border-bottom: 1px solid rgba(157, 169, 160, 0.18) !important;
-}
-
-/* everforest-deep-controls */
-button,
-[role="button"],
-input,
-textarea,
-select,
-[role="textbox"] {
-  background: var(--ef-bg1) !important;
-  background-color: var(--ef-bg1) !important;
-  color: var(--ef-fg) !important;
-  border: 1px solid var(--ef-bg5) !important;
-  border-radius: 9px !important;
-}
-
-button:hover,
-[role="button"]:hover {
-  background: var(--ef-bg2) !important;
-  background-color: var(--ef-bg2) !important;
-  color: var(--ef-green) !important;
-  border-color: var(--ef-aqua) !important;
-  box-shadow: 0 6px 16px rgba(35, 42, 46, 0.18) !important;
-}
-
-button:not(:disabled)[type="submit"],
-button:not(:disabled)[class*="primary"],
-button:not(:disabled)[role="button"] {
-  background:
-    linear-gradient(180deg, rgba(167, 192, 128, 0.10), rgba(167, 192, 128, 0)),
-    var(--ef-green) !important;
-  background-color: var(--ef-green) !important;
-  color: var(--ef-bg-dim) !important;
-  border: 1px solid #b9cfa0 !important;
-  font-weight: 750 !important;
-  box-shadow:
-    0 7px 18px rgba(167, 192, 128, 0.12),
-    inset 0 1px 0 rgba(211, 198, 170, 0.20) !important;
-}
-
-button:disabled {
-  background: var(--ef-bg2) !important;
-  background-color: var(--ef-bg2) !important;
-  color: var(--ef-grey1) !important;
-  border: 1px solid var(--ef-bg4) !important;
-  opacity: 0.58 !important;
-}
-
-input,
-textarea,
-select,
-[role="textbox"] {
-  background: rgba(45, 53, 59, 0.92) !important;
-  background-color: rgba(45, 53, 59, 0.92) !important;
-  caret-color: var(--ef-green) !important;
-}
-
-input:focus,
-textarea:focus,
-select:focus,
-[role="textbox"]:focus {
-  border-color: var(--ef-aqua) !important;
-  outline: 1px solid var(--ef-aqua) !important;
-  box-shadow:
-    0 0 0 3px rgba(131, 192, 146, 0.13),
-    inset 0 1px 3px rgba(35, 42, 46, 0.24) !important;
-}
-
-::placeholder {
-  color: var(--ef-grey1) !important;
-}
-
-input[type="checkbox"] {
-  accent-color: var(--ef-green) !important;
-}
-
-/* everforest-deep-status */
-[class*="success" i],
-[class*="complete" i],
-[aria-label*="Complete" i] {
-  color: var(--ef-green) !important;
-}
-
-[class*="warning" i],
-[class*="beta" i],
-[aria-label*="warning" i] {
-  color: var(--ef-yellow) !important;
-}
-
-[class*="error" i],
-[class*="danger" i],
-[aria-label*="error" i] {
-  color: var(--ef-red) !important;
-}
-
-[role="alert"] {
-  background: rgba(219, 188, 127, 0.095) !important;
-  background-color: rgba(219, 188, 127, 0.095) !important;
-  color: var(--ef-yellow) !important;
-  border: 1px solid rgba(219, 188, 127, 0.28) !important;
-  border-radius: 10px !important;
-}
-
-/* everforest-deep-details */
-hr,
-[role="separator"] {
-  background: rgba(157, 169, 160, 0.13) !important;
-  border-color: rgba(157, 169, 160, 0.13) !important;
-}
-
-svg {
-  color: var(--ef-grey2) !important;
-}
-
-::selection {
-  background: rgba(127, 187, 179, 0.34) !important;
-  color: var(--ef-fg) !important;
-}
-
-* {
-  scrollbar-width: thin;
-  scrollbar-color: var(--ef-bg5) var(--ef-bg-dim);
-}
-
-::-webkit-scrollbar {
-  width: 10px !important;
-  height: 10px !important;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--ef-bg-dim) !important;
-}
-
-::-webkit-scrollbar-thumb {
-  background: var(--ef-bg5) !important;
-  border: 2px solid var(--ef-bg-dim) !important;
-  border-radius: 999px !important;
-}
-
-/* everforest-no footer */
-footer,
-.Footer,
-#footer,
-[class*="Footer"] {
-  display: none !important;
-}
-
-/* everforest-dashboard-surfaces */
-body,
-html,
-#root,
-#__next,
-[role="main"],
-main,
-main > div,
-main section,
-aside,
-nav {
-  background: var(--everforest-bg-dim) !important;
-}
-
-header,
-header > div,
-nav,
-nav > div,
-aside,
-aside > div,
-[role="navigation"],
-[role="complementary"] {
-  background: rgba(35, 42, 46, 0.96) !important;
-  border-color: var(--everforest-border) !important;
-}
-
-/* everforest-dashboard-panels */
-section,
-article,
-[role="rowgroup"],
-[role="table"],
-table,
-thead,
-tbody,
-[class*="table"],
-[class*="Table"],
-[class*="container"],
-[class*="Container"] {
-  background: var(--everforest-bg0) !important;
-  color: var(--everforest-fg) !important;
-  border-color: var(--everforest-border) !important;
-}
-
-tr,
-[role="row"] {
-  background: transparent !important;
-  background-color: transparent !important;
-  border-bottom: 1px solid rgba(157, 169, 160, 0.10) !important;
-}
-
-tr:nth-child(even),
-[role="row"]:nth-child(even) {
-  background: rgba(52, 63, 68, 0.22) !important;
-  background-color: rgba(52, 63, 68, 0.22) !important;
-}
-
-tr:hover,
-[role="row"]:hover {
-  background: rgba(131, 192, 146, 0.06) !important;
-  background-color: rgba(131, 192, 146, 0.06) !important;
-}
-
-th,
-[role="columnheader"] {
-  background: #232a2e !important;
-  background-color: #232a2e !important;
-  color: #9da9a0 !important;
-  border-bottom: 1px solid rgba(157, 169, 160, 0.16) !important;
-}
-
-td,
-[role="cell"] {
-  color: var(--everforest-fg) !important;
-  border-color: var(--everforest-border) !important;
-}
-
-/* everforest-dashboard-navigation */
-a,
-[role="link"],
-nav button,
-nav [role="button"] {
-  color: var(--everforest-fg) !important;
+  color: var(--everforest-green) !important;
 }
 
 nav [aria-current="page"],
 nav [aria-selected="true"],
-nav [data-selected="true"],
-nav [class*="active"],
-nav [class*="selected"],
+nav [class*="active" i],
+nav [class*="selected" i],
 [aria-current="page"] {
-  background: rgba(167, 192, 128, 0.16) !important;
+  background: rgba(167, 192, 128, 0.14) !important;
+  background-color: rgba(167, 192, 128, 0.14) !important;
+  background-image: none !important;
   color: var(--everforest-green) !important;
   border-left: 3px solid var(--everforest-green) !important;
-  border-radius: 6px !important;
+  border-radius: 8px !important;
 }
 
-/* everforest-dashboard-buttons-and-fields */
-button,
-[role="button"],
-input,
-textarea,
-select {
-  background: var(--everforest-bg1) !important;
-  color: var(--everforest-fg) !important;
-  border: 1px solid var(--everforest-bg5) !important;
-}
-
-button:hover,
-[role="button"]:hover {
-  background: var(--everforest-bg3) !important;
-  color: var(--everforest-aqua) !important;
-  border-color: var(--everforest-aqua) !important;
-}
-
-button[class*="primary"],
-button[type="submit"],
-[role="button"][class*="primary"] {
-  background: var(--everforest-green) !important;
-  color: var(--everforest-bg-dim) !important;
-  border-color: var(--everforest-green) !important;
-}
-
-/* everforest-dashboard-statuses */
-[class*="success"],
-[class*="Success"],
-[aria-label*="Complete" i],
-[aria-label*="complete" i] {
+/* Remove green/blue background blocks from status labels. */
+[class*="complete" i],
+[class*="success" i],
+[aria-label*="Complete" i] {
   color: var(--everforest-green) !important;
-  background: rgba(167, 192, 128, 0.10) !important;
-}
-
-[class*="warning"],
-[class*="Warning"] {
-  color: var(--everforest-yellow) !important;
-  background: rgba(219, 188, 127, 0.10) !important;
-}
-
-[class*="error"],
-[class*="Error"],
-[class*="danger"],
-[class*="Danger"] {
-  color: var(--everforest-red) !important;
-  background: rgba(230, 126, 128, 0.10) !important;
-}
-
-[class*="blue"],
-[class*="Blue"] {
-  color: var(--everforest-aqua) !important;
-}
-
-/* everforest-dashboard-icons-and-dividers */
-svg {
-  color: var(--everforest-grey2) !important;
-}
-
-button svg,
-a svg,
-[role="button"] svg {
-  fill: currentColor !important;
-}
-
-hr,
-[role="separator"] {
-  border-color: var(--everforest-border) !important;
-  background: var(--everforest-border) !important;
-}
-
-::selection {
-  background: rgba(167, 192, 128, 0.38) !important;
-}
-
-/* everforest-meta-dashboard-exact */
-body._9l9u,
-body._9l9u[style],
-body[style*="rgb(28, 43, 51)"],
-[style*="rgb(28, 43, 51)"] {
-  background: #232a2e !important;
-  background-color: #232a2e !important;
+  background: transparent !important;
+  background-color: transparent !important;
   background-image: none !important;
 }
 
-[class*="x6s0dn4"][class*="x78zum5"][class*="x1qughib"] {
-  background: #232a2e !important;
-  background-color: #232a2e !important;
+[class*="draft" i] {
+  color: var(--everforest-muted) !important;
+  background: transparent !important;
+  background-color: transparent !important;
 }
 
-[class*="x5jzwa4"][class*="x13dflua"],
-nav,
-nav > div,
-nav > div > div,
-nav [role="list"] {
-  background: #232a2e !important;
-  background-color: #232a2e !important;
+[class*="beta" i],
+[class*="warning" i] {
+  color: var(--everforest-yellow) !important;
+  background: transparent !important;
+  background-color: transparent !important;
 }
 
-[class*="x4nwuxf"],
-[class*="x4nwuxf"] div,
-[class*="x4nwuxf"] section,
-[style*="rgb(52, 72, 84)"] {
-  background: #343f44 !important;
-  background-color: #343f44 !important;
-}
-
-[class*="x78zum5"][class*="xdt5ytf"] {
-  background: #232a2e !important;
-  background-color: #232a2e !important;
-}
-
-[class*="x5jzwa4"][class*="xjwep3j"],
-[class*="x1pczhz8"][class*="x1wcsgtt"],
-main,
-main > div,
-[role="main"] {
-  background: #232a2e !important;
-  background-color: #232a2e !important;
-}
-
-/* everforest-meta-panels */
+/* Inputs and buttons */
 input,
 textarea,
 select,
 [role="textbox"] {
-  background: #2d353b !important;
-  background-color: #2d353b !important;
-  color: #d3c6aa !important;
+  background: var(--everforest-canvas) !important;
+  background-color: var(--everforest-canvas) !important;
+  color: var(--everforest-text) !important;
   border: 1px solid #56635f !important;
   border-radius: 8px !important;
 }
 
-input:focus,
-textarea:focus,
-select:focus,
-[role="textbox"]:focus {
-  border-color: #83c092 !important;
-  outline: 1px solid #83c092 !important;
-  box-shadow: 0 0 0 3px rgba(131, 192, 146, 0.14) !important;
-}
-
-[role="alert"] {
-  background: rgba(219, 188, 127, 0.12) !important;
-  background-color: rgba(219, 188, 127, 0.12) !important;
-  border: 1px solid rgba(219, 188, 127, 0.34) !important;
-  color: #dbbc7f !important;
-}
-
-[role="alert"] [class*="xh8yej3"] {
-  background: transparent !important;
-  background-image: none !important;
-}
-
-[style*="rgb(105, 45, 0)"] {
-  background: rgba(219, 188, 127, 0.12) !important;
-  background-color: rgba(219, 188, 127, 0.12) !important;
-  border: 1px solid rgba(219, 188, 127, 0.34) !important;
-}
-
-/* everforest-meta-active-navigation */
-nav [aria-current="page"],
-nav [aria-selected="true"],
-nav [class*="active"],
-nav [class*="selected"] {
-  background: rgba(167, 192, 128, 0.16) !important;
-  background-color: rgba(167, 192, 128, 0.16) !important;
-  border-left: 3px solid #a7c080 !important;
-  color: #d3c6aa !important;
-}
-
-/* Meta's selected navigation uses a blue hover/pressed surface */
-[class*="xh8yej3"][style],
-[class*="xh8yej3"][class*="x47corl"] {
-  background: rgba(167, 192, 128, 0.12) !important;
-  background-color: rgba(167, 192, 128, 0.12) !important;
-  background-image: none !important;
-}
-
-/* everforest-meta-buttons */
-button {
-  color: #d3c6aa !important;
-  border-color: #56635f !important;
-}
-
-button:not(:disabled):hover {
-  background: #3d484d !important;
-  background-color: #3d484d !important;
-  border-color: #83c092 !important;
-}
-
-button:not(:disabled)[type="submit"],
-button:not(:disabled)[class*="primary"] {
-  background: #a7c080 !important;
-  background-color: #a7c080 !important;
-  border: 1px solid #a7c080 !important;
-  color: #232a2e !important;
-}
-
-button:disabled {
-  background: #3d484d !important;
-  background-color: #3d484d !important;
-  color: #859289 !important;
-  border: 1px solid #4f5b58 !important;
-}
-
-/* everforest-meta-checkbox */
-input[type="checkbox"] {
-  accent-color: #a7c080 !important;
-  border-color: #56635f !important;
-}
-
-/* everforest-meta-scrollbars */
-* {
-  scrollbar-color: #56635f #232a2e;
-}
-
-/* everforest-polish */
-html,
-body {
-  background: #232a2e !important;
-  background-color: #232a2e !important;
-  color: #d3c6aa !important;
-}
-
-/* Keep structural chrome distinct without flattening every container. */
-body._9l9u .x1n2onr6.x1ja2u2z,
-body._9l9u [aria-label="Left nav sidebar section"] {
-  background: #232a2e !important;
-  background-color: #232a2e !important;
-}
-
-body._9l9u [aria-label="Left nav sidebar section"] {
-  border-right: 1px solid rgba(157, 169, 160, 0.14) !important;
-}
-
-/* Search and top utility surfaces */
-input[placeholder="Search for pages or documentation"] {
-  background: #343f44 !important;
-  background-color: #343f44 !important;
-  border: 1px solid #4f5b58 !important;
-  border-radius: 10px !important;
-}
-
-/* Table regions should remain calm and readable. */
-tr,
-[role="row"] {
-  background: transparent !important;
-  background-color: transparent !important;
-  border-bottom: 1px solid rgba(157, 169, 160, 0.10) !important;
-}
-
-tr:nth-child(even),
-[role="row"]:nth-child(even) {
-  background: rgba(52, 63, 68, 0.22) !important;
-  background-color: rgba(52, 63, 68, 0.22) !important;
-}
-
-tr:hover,
-[role="row"]:hover {
-  background: rgba(131, 192, 146, 0.06) !important;
-  background-color: rgba(131, 192, 146, 0.06) !important;
-}
-
-th,
-[role="columnheader"] {
-  background: #232a2e !important;
-  background-color: #232a2e !important;
-  color: #9da9a0 !important;
-  border-bottom: 1px solid rgba(157, 169, 160, 0.16) !important;
-}
-
-/* Consolidated card surfaces. */
-[role="article"],
-[role="dialog"],
-[role="menu"],
-[role="listbox"] {
-  background: #343f44 !important;
-  background-color: #343f44 !important;
-  border: 1px solid rgba(157, 169, 160, 0.16) !important;
-  border-radius: 12px !important;
-  box-shadow: 0 10px 28px rgba(35, 42, 46, 0.22) !important;
-}
-
-/* Text hierarchy */
-h1,
-h2,
-h3,
-strong,
-b {
-  color: #d3c6aa !important;
-}
-
-p,
-label,
-li,
-dd,
-dt,
-small,
-span {
-  color: #d3c6aa !important;
-}
-
-/* Muted metadata without washing out status text. */
-[class*="metadata" i],
-[class*="secondary" i],
-[class*="subtitle" i] {
-  color: #9da9a0 !important;
-}
-
-/* Keep links teal and restrained. */
-a,
-[role="link"] {
-  color: #83c092 !important;
-  text-decoration-thickness: 1px !important;
-  text-underline-offset: 2px !important;
-}
-
-a:hover,
-[role="link"]:hover {
-  color: #a7c080 !important;
-}
-
-/* Buttons get consistent corners and no accidental broad fills. */
-button {
+button,
+[role="button"] {
+  background: var(--everforest-surface) !important;
+  background-color: var(--everforest-surface) !important;
+  color: var(--everforest-text) !important;
+  border: 1px solid #56635f !important;
   border-radius: 8px !important;
-  transition:
-    background-color 160ms ease,
-    border-color 160ms ease,
-    color 160ms ease !important;
 }
 
-button:disabled {
-  opacity: 0.62 !important;
+button:hover,
+[role="button"]:hover {
+  background: var(--everforest-surface-hover) !important;
+  background-color: var(--everforest-surface-hover) !important;
+  color: var(--everforest-aqua) !important;
+  border-color: var(--everforest-aqua) !important;
 }
 
 button:not(:disabled)[type="submit"] {
-  background: #a7c080 !important;
-  background-color: #a7c080 !important;
-  color: #232a2e !important;
-  border: 1px solid #a7c080 !important;
-  font-weight: 700 !important;
+  background: var(--everforest-green) !important;
+  background-color: var(--everforest-green) !important;
+  color: var(--everforest-sidebar) !important;
+  border: 1px solid var(--everforest-green) !important;
 }
 
-/* Statuses stay semantic and avoid large blue/green blocks. */
-[class*="complete" i],
-[aria-label*="Complete" i] {
-  color: #a7c080 !important;
-}
-
-[class*="draft" i] {
+button:disabled {
+  background: #3d484d !important;
+  background-color: #3d484d !important;
   color: #859289 !important;
+  border: 1px solid #4f5b58 !important;
 }
 
-[class*="beta" i] {
-  color: #dbbc7f !important;
-}
-
-/* Focus ring is the only strong accent on interactive surfaces. */
-button:focus-visible,
-a:focus-visible,
-input:focus-visible,
-textarea:focus-visible,
-select:focus-visible,
-[role="button"]:focus-visible,
-[role="textbox"]:focus-visible {
-  outline: 2px solid #83c092 !important;
-  outline-offset: 2px !important;
-  box-shadow: none !important;
-}
-
-/* everforest-build-number-cleanup */
-/* Keep table structure intact; only remove borders from build/code pill surfaces. */
-td:first-child > div,
-td:nth-child(2) > div,
-[role="cell"]:first-child > div,
-[role="cell"]:nth-child(2) > div,
-td:first-child [style*="56635" i],
-td:nth-child(2) [style*="56635" i],
-[role="cell"]:first-child [style*="56635" i],
-[role="cell"]:nth-child(2) [style*="56635" i] {
-  border: none !important;
-  border-color: transparent !important;
-  outline: none !important;
-  box-shadow: none !important;
-}
-
-/* everforest-final-build-table-cleanup */
-/* Build/code columns: remove every visual surface while preserving layout. */
+/* Build/code columns stay completely flat. */
 td:nth-child(1),
 td:nth-child(2),
 [role="cell"]:nth-child(1),
-[role="cell"]:nth-child(2) {
-  border: none !important;
-  border-color: transparent !important;
-  border-width: 0 !important;
-  outline: none !important;
-  box-shadow: none !important;
-  background: transparent !important;
-  background-color: transparent !important;
-  background-image: none !important;
-}
-
+[role="cell"]:nth-child(2),
 td:nth-child(1) *,
 td:nth-child(2) *,
 [role="cell"]:nth-child(1) *,
 [role="cell"]:nth-child(2) * {
-  border: none !important;
-  border-color: transparent !important;
-  border-width: 0 !important;
-  border-radius: 0 !important;
-  outline: none !important;
-  box-shadow: none !important;
   background: transparent !important;
   background-color: transparent !important;
   background-image: none !important;
+  border: none !important;
+  border-width: 0 !important;
+  border-color: transparent !important;
+  outline: none !important;
+  box-shadow: none !important;
 }
 
-/* everforest-final-main-canvas */
-html,
-body,
-body._9l9u,
-body._9l9u[style],
-[id^="mount_"],
-[id^="mount_"] > div,
-main,
-main > div,
-main section,
-[role="main"] {
-  background: #2d353b !important;
-  background-color: #2d353b !important;
-  background-image: none !important;
+/* Consistent icons and scrollbars. */
+svg {
+  color: var(--everforest-muted) !important;
 }
 
-/* Meta's dashboard content column observed in the live layout. */
-[class*="x78zum5"][class*="xdt5ytf"],
-[class*="x5jzwa4"][class*="xjwep3j"] {
-  background: #2d353b !important;
-  background-color: #2d353b !important;
-  background-image: none !important;
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #56635f var(--everforest-sidebar);
 }
