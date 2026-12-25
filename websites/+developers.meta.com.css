@@ -800,3 +800,33 @@ select:focus-visible,
   outline-offset: 2px !important;
   box-shadow: none !important;
 }
+
+/* everforest-build-number-cleanup */
+/* Remove the number/code pill outlines in dashboard build tables. */
+td:first-child,
+td:first-child > div,
+td:first-child > div > div,
+[role="cell"]:first-child,
+[role="cell"]:first-child > div,
+[role="cell"]:first-child > div > div {
+  border: none !important;
+  border-color: transparent !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Remove any inline/Meta-generated 56635F border from the build and code columns. */
+td:nth-child(1) [style*="56635" i],
+td:nth-child(1) [style*="56635f" i],
+td:nth-child(2) [style*="56635" i],
+td:nth-child(2) [style*="56635f" i],
+[role="cell"]:nth-child(1) [style*="56635" i],
+[role="cell"]:nth-child(1) [style*="56635f" i],
+[role="cell"]:nth-child(2) [style*="56635" i],
+[role="cell"]:nth-child(2) [style*="56635f" i] {
+  border: none !important;
+  border-color: transparent !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
