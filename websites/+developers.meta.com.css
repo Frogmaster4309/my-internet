@@ -17,31 +17,28 @@ html,
 body,
 body._9l9u,
 body._9l9u[style],
-#root,
-#__next,
 main,
 main > div,
 main section,
 [role="main"] {
-  background: var(--everforest-canvas) !important;
-  background-color: var(--everforest-canvas) !important;
+  background: #2d353b !important;
+  background-color: #2d353b !important;
   background-image: none !important;
-  color: var(--everforest-text) !important;
+  color: #d3c6aa !important;
 }
 
-header,
-header > div,
+/* Meta generated chrome surfaces */
+[class*="x6s0dn4"][class*="x78zum5"][class*="x1qughib"],
+[class*="x5jzwa4"][class*="x13dflua"],
 nav,
-av,
 nav > div,
-nav [role="list"],
 aside,
 aside > div,
 [aria-label="Left nav sidebar section"] {
-  background: var(--everforest-sidebar) !important;
-  background-color: var(--everforest-sidebar) !important;
+  background: #232a2e !important;
+  background-color: #232a2e !important;
   background-image: none !important;
-  border-color: var(--everforest-border-color) !important;
+  border-color: rgba(157, 169, 160, 0.14) !important;
 }
 
 /* Tables and cards */
@@ -99,7 +96,7 @@ small,
 span,
 td,
 [role="cell"] {
-  color: var(--everforest-text) !important;
+  color: #d3c6aa !important;
 }
 
 h1,
@@ -110,13 +107,13 @@ h5,
 h6,
 strong,
 b {
-  color: var(--everforest-text) !important;
+  color: #d3c6aa !important;
 }
 
 /* Navigation and links */
 a,
 [role="link"] {
-  color: var(--everforest-aqua) !important;
+  color: #83c092 !important;
 }
 
 a:hover,
@@ -132,30 +129,29 @@ nav [class*="selected" i],
   background: rgba(167, 192, 128, 0.14) !important;
   background-color: rgba(167, 192, 128, 0.14) !important;
   background-image: none !important;
-  color: var(--everforest-green) !important;
-  border-left: 3px solid var(--everforest-green) !important;
+  color: #a7c080 !important;
+  border-left: 3px solid #a7c080 !important;
   border-radius: 8px !important;
 }
 
 /* Remove green/blue background blocks from status labels. */
 [class*="complete" i],
-[class*="success" i],
 [aria-label*="Complete" i] {
-  color: var(--everforest-green) !important;
+  color: #a7c080 !important;
   background: transparent !important;
   background-color: transparent !important;
   background-image: none !important;
 }
 
 [class*="draft" i] {
-  color: var(--everforest-muted) !important;
+  color: #859289 !important;
   background: transparent !important;
   background-color: transparent !important;
 }
 
 [class*="beta" i],
 [class*="warning" i] {
-  color: var(--everforest-yellow) !important;
+  color: #dbbc7f !important;
   background: transparent !important;
   background-color: transparent !important;
 }
@@ -165,42 +161,34 @@ input,
 textarea,
 select,
 [role="textbox"] {
-  background: var(--everforest-canvas) !important;
-  background-color: var(--everforest-canvas) !important;
-  color: var(--everforest-text) !important;
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  color: #d3c6aa !important;
   border: 1px solid #56635f !important;
-  border-radius: 8px !important;
 }
 
 button,
 [role="button"] {
-  background: var(--everforest-surface) !important;
-  background-color: var(--everforest-surface) !important;
-  color: var(--everforest-text) !important;
+  background: #343f44 !important;
+  background-color: #343f44 !important;
+  color: #d3c6aa !important;
   border: 1px solid #56635f !important;
-  border-radius: 8px !important;
 }
 
 button:hover,
 [role="button"]:hover {
-  background: var(--everforest-surface-hover) !important;
-  background-color: var(--everforest-surface-hover) !important;
-  color: var(--everforest-aqua) !important;
-  border-color: var(--everforest-aqua) !important;
-}
-
-button:not(:disabled)[type="submit"] {
-  background: var(--everforest-green) !important;
-  background-color: var(--everforest-green) !important;
-  color: var(--everforest-sidebar) !important;
-  border: 1px solid var(--everforest-green) !important;
-}
-
-button:disabled {
   background: #3d484d !important;
   background-color: #3d484d !important;
-  color: #859289 !important;
-  border: 1px solid #4f5b58 !important;
+  color: #83c092 !important;
+  border-color: #83c092 !important;
+}
+
+button:not(:disabled)[type="submit"],
+button:not(:disabled)[class*="primary" i] {
+  background: #a7c080 !important;
+  background-color: #a7c080 !important;
+  color: #232a2e !important;
+  border: 1px solid #a7c080 !important;
 }
 
 /* Build/code columns stay completely flat. */
