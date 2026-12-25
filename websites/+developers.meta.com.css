@@ -21,8 +21,8 @@ main,
 main > div,
 main section,
 [role="main"] {
-  background: #2d353b !important;
-  background-color: #2d353b !important;
+  background: #232a2e !important;
+  background-color: #232a2e !important;
   background-image: none !important;
   color: #d3c6aa !important;
 }
@@ -60,10 +60,10 @@ tbody {
 
 tr,
 [role="row"] {
-  background: transparent !important;
-  background-color: transparent !important;
+  background: #2d353b !important;
+  background-color: #2d353b !important;
   background-image: none !important;
-  border-bottom: 1px solid rgba(157, 169, 160, 0.10) !important;
+  border-bottom: 1px solid rgba(157, 169, 160, 0.08) !important;
 }
 
 tr:nth-child(even),
@@ -74,16 +74,16 @@ tr:nth-child(even),
 
 tr:hover,
 [role="row"]:hover {
-  background: rgba(131, 192, 146, 0.06) !important;
-  background-color: rgba(131, 192, 146, 0.06) !important;
+  background: #343f44 !important;
+  background-color: #343f44 !important;
 }
 
 th,
 [role="columnheader"] {
-  background: var(--everforest-canvas) !important;
-  background-color: var(--everforest-canvas) !important;
-  color: var(--everforest-muted) !important;
-  border-bottom: 1px solid var(--everforest-border-color) !important;
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  color: #9da9a0 !important;
+  border-bottom: 1px solid rgba(157, 169, 160, 0.14) !important;
 }
 
 /* Clean text hierarchy */
