@@ -22,57 +22,89 @@
   --everforest-border: rgba(157, 169, 160, 0.18) !important;
 }
 
-html,
-body,
-nav,
-header,
-footer,
-main,
-section,
-#main,
-#root,
-#__next,
-.app,
-.app-root,
-.sidebar,
-.side-bar,
-[class*="Header"],
-[class*="Footer"],
-[class*="Sidebar"],
-[class*="Layout"],
-[class*="Navigation"],
-[class*="background"] {
-  background-color: transparent !important;
-  background-image: none !important;
-  background: none !important;
-  border-color: var(--everforest-border) !important;
-  box-shadow: none !important;
-}
-
-html,
-body {
-  background: #232a2e !important;
-  background-color: #232a2e !important;
-  color: #d3c6aa !important;
-}
-
-/* everforest-darkreader */
+/* everforest-deep-palette */
 :root {
-  --darkreader-background-ffffff: transparent !important;
-  --darkreader-background-f8f9fa: transparent !important;
-  --darkreader-text-000000: var(--everforest-fg) !important;
+  --ef-bg-dim: #232a2e !important;
+  --ef-bg0: #2d353b !important;
+  --ef-bg1: #343f44 !important;
+  --ef-bg2: #3d484d !important;
+  --ef-bg3: #475258 !important;
+  --ef-bg4: #4f5b58 !important;
+  --ef-bg5: #56635f !important;
+  --ef-fg: #d3c6aa !important;
+  --ef-grey0: #7a8478 !important;
+  --ef-grey1: #859289 !important;
+  --ef-grey2: #9da9a0 !important;
+  --ef-red: #e67e80 !important;
+  --ef-orange: #e69875 !important;
+  --ef-yellow: #dbbc7f !important;
+  --ef-green: #a7c080 !important;
+  --ef-aqua: #83c092 !important;
+  --ef-blue: #7fbbb3 !important;
+  --ef-purple: #d699b9 !important;
 }
 
-/* everforest-text */
+/* everforest-deep-chrome */
 body,
+body._9l9u,
+html {
+  background:
+    radial-gradient(circle at 82% 8%, rgba(131, 192, 146, 0.055), transparent 28rem),
+    radial-gradient(circle at 12% 92%, rgba(167, 192, 128, 0.035), transparent 30rem),
+    var(--ef-bg-dim) !important;
+  background-color: var(--ef-bg-dim) !important;
+  background-image:
+    radial-gradient(circle at 82% 8%, rgba(131, 192, 146, 0.055), transparent 28rem),
+    radial-gradient(circle at 12% 92%, rgba(167, 192, 128, 0.035), transparent 30rem) !important;
+  color: var(--ef-fg) !important;
+}
+
+header,
+nav,
+nav > div,
+nav [role="list"],
+aside,
+aside > div,
+[aria-label="Left nav sidebar section"] {
+  background: rgba(35, 42, 46, 0.96) !important;
+  background-color: rgba(35, 42, 46, 0.96) !important;
+  border-color: rgba(157, 169, 160, 0.14) !important;
+}
+
+/* everforest-deep-panels */
+[role="article"],
+[role="dialog"],
+[role="menu"],
+[role="listbox"],
+[class*="Card"],
+[class*="card"],
+[class*="Modal"],
+[class*="modal"],
+[class*="Panel"],
+[class*="panel"] {
+  background:
+    linear-gradient(145deg, rgba(71, 82, 88, 0.26), rgba(52, 63, 68, 0.62)),
+    var(--ef-bg1) !important;
+  background-color: var(--ef-bg1) !important;
+  border: 1px solid rgba(157, 169, 160, 0.18) !important;
+  border-radius: 12px !important;
+  box-shadow:
+    0 14px 34px rgba(35, 42, 46, 0.28),
+    inset 0 1px 0 rgba(211, 198, 170, 0.025) !important;
+}
+
+/* everforest-deep-text */
 p,
 span,
 label,
 li,
 dt,
 dd,
-small {
-  color: var(--everforest-fg) !important;
+small,
+body,
+td,
+[role="cell"] {
+  color: var(--ef-fg) !important;
 }
 
 h1,
@@ -83,139 +115,200 @@ h5,
 h6,
 strong,
 b {
-  color: var(--everforest-fg) !important;
+  color: var(--ef-fg) !important;
+  text-shadow: 0 1px rgba(35, 42, 46, 0.7);
 }
 
-/* everforest-links */
+/* everforest-deep-links */
 a,
 [role="link"] {
-  color: #83c092 !important;
-  text-decoration-thickness: 1px !important;
-  text-underline-offset: 2px !important;
+  color: var(--ef-aqua) !important;
 }
 
 a:hover,
 [role="link"]:hover {
-  color: #a7c080 !important;
+  color: var(--ef-green) !important;
 }
 
-/* everforest-controls */
+/* everforest-deep-navigation */
+nav [aria-current="page"],
+nav [aria-selected="true"],
+nav [data-selected="true"],
+nav [class*="active"],
+nav [class*="selected"],
+[aria-current="page"] {
+  background:
+    linear-gradient(90deg, rgba(167, 192, 128, 0.19), rgba(131, 192, 146, 0.07)) !important;
+  background-color: rgba(167, 192, 128, 0.12) !important;
+  color: var(--ef-green) !important;
+  border-left: 3px solid var(--ef-green) !important;
+  border-radius: 8px !important;
+  box-shadow: inset 0 0 18px rgba(167, 192, 128, 0.025) !important;
+}
+
+nav [aria-current="page"] *,
+nav [aria-selected="true"] * {
+  color: var(--ef-fg) !important;
+}
+
+/* everforest-deep-table */
+table,
+thead,
+tbody,
+[role="table"],
+[role="rowgroup"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  border-color: rgba(157, 169, 160, 0.12) !important;
+}
+
+tr,
+[role="row"] {
+  background: rgba(52, 63, 68, 0.10) !important;
+  background-color: rgba(52, 63, 68, 0.10) !important;
+  border-bottom: 1px solid rgba(157, 169, 160, 0.10) !important;
+}
+
+tr:nth-child(even),
+[role="row"]:nth-child(even) {
+  background: rgba(52, 63, 68, 0.24) !important;
+  background-color: rgba(52, 63, 68, 0.24) !important;
+}
+
+tr:hover,
+[role="row"]:hover {
+  background: rgba(131, 192, 146, 0.065) !important;
+  background-color: rgba(131, 192, 146, 0.065) !important;
+}
+
+th,
+[role="columnheader"] {
+  background: rgba(35, 42, 46, 0.92) !important;
+  background-color: rgba(35, 42, 46, 0.92) !important;
+  color: var(--ef-grey2) !important;
+  border-bottom: 1px solid rgba(157, 169, 160, 0.18) !important;
+}
+
+/* everforest-deep-controls */
 button,
 [role="button"],
 input,
 textarea,
-select {
-  color: var(--everforest-fg) !important;
-  border-color: var(--everforest-bg5) !important;
-  border-radius: 8px !important;
-}
-
-button,
-[role="button"] {
-  background: var(--everforest-bg1) !important;
+select,
+[role="textbox"] {
+  background: var(--ef-bg1) !important;
+  background-color: var(--ef-bg1) !important;
+  color: var(--ef-fg) !important;
+  border: 1px solid var(--ef-bg5) !important;
+  border-radius: 9px !important;
 }
 
 button:hover,
 [role="button"]:hover {
-  background: var(--everforest-bg2) !important;
-  border-color: var(--everforest-aqua) !important;
+  background: var(--ef-bg2) !important;
+  background-color: var(--ef-bg2) !important;
+  color: var(--ef-green) !important;
+  border-color: var(--ef-aqua) !important;
+  box-shadow: 0 6px 16px rgba(35, 42, 46, 0.18) !important;
 }
 
-button[class*="primary"],
-button[data-variant="primary"],
-button[type="submit"],
-[class*="primary"]:is(button) {
-  background: var(--everforest-green) !important;
-  border: 1px solid var(--everforest-green) !important;
-  color: var(--everforest-bg-dim) !important;
-  font-weight: 700 !important;
+button:not(:disabled)[type="submit"],
+button:not(:disabled)[class*="primary"],
+button:not(:disabled)[role="button"] {
+  background:
+    linear-gradient(180deg, rgba(167, 192, 128, 0.10), rgba(167, 192, 128, 0)),
+    var(--ef-green) !important;
+  background-color: var(--ef-green) !important;
+  color: var(--ef-bg-dim) !important;
+  border: 1px solid #b9cfa0 !important;
+  font-weight: 750 !important;
+  box-shadow:
+    0 7px 18px rgba(167, 192, 128, 0.12),
+    inset 0 1px 0 rgba(211, 198, 170, 0.20) !important;
+}
+
+button:disabled {
+  background: var(--ef-bg2) !important;
+  background-color: var(--ef-bg2) !important;
+  color: var(--ef-grey1) !important;
+  border: 1px solid var(--ef-bg4) !important;
+  opacity: 0.58 !important;
 }
 
 input,
 textarea,
-select {
-  background: var(--everforest-bg0) !important;
-  border: 1px solid var(--everforest-bg5) !important;
+select,
+[role="textbox"] {
+  background: rgba(45, 53, 59, 0.92) !important;
+  background-color: rgba(45, 53, 59, 0.92) !important;
+  caret-color: var(--ef-green) !important;
 }
 
 input:focus,
 textarea:focus,
-select:focus {
-  border-color: var(--everforest-aqua) !important;
-  outline: 1px solid var(--everforest-aqua) !important;
-  box-shadow: 0 0 0 3px rgba(131, 192, 146, 0.12) !important;
+select:focus,
+[role="textbox"]:focus {
+  border-color: var(--ef-aqua) !important;
+  outline: 1px solid var(--ef-aqua) !important;
+  box-shadow:
+    0 0 0 3px rgba(131, 192, 146, 0.13),
+    inset 0 1px 3px rgba(35, 42, 46, 0.24) !important;
 }
 
 ::placeholder {
-  color: var(--everforest-grey1) !important;
+  color: var(--ef-grey1) !important;
 }
 
-/* everforest-status */
-.success,
-[aria-label*="success" i],
-[class*="success"] {
-  color: var(--everforest-green) !important;
+input[type="checkbox"] {
+  accent-color: var(--ef-green) !important;
 }
 
-.warning,
-[aria-label*="warning" i],
-[class*="warning"] {
-  color: var(--everforest-yellow) !important;
+/* everforest-deep-status */
+[class*="success" i],
+[class*="complete" i],
+[aria-label*="Complete" i] {
+  color: var(--ef-green) !important;
 }
 
-.error,
-.danger,
-[aria-label*="error" i],
-[class*="error"],
-[class*="danger"] {
-  color: var(--everforest-red) !important;
+[class*="warning" i],
+[class*="beta" i],
+[aria-label*="warning" i] {
+  color: var(--ef-yellow) !important;
 }
 
-/* everforest-glass surfaces */
-[class*="Card"],
-[class*="card"],
-[class*="Modal"],
-[class*="modal"],
-[class*="Popover"],
-[class*="popover"],
-[class*="Menu"],
-[class*="menu"],
-[class*="Panel"],
-[class*="panel"],
-[class*="Dropdown"],
-[class*="dropdown"] {
-  background: var(--everforest-surface) !important;
-  color: var(--everforest-fg) !important;
-  border: 1px solid var(--everforest-border) !important;
-  border-radius: 12px !important;
-  box-shadow: 0 12px 34px rgba(35, 42, 46, 0.32) !important;
-  backdrop-filter: blur(18px) saturate(140%) !important;
+[class*="error" i],
+[class*="danger" i],
+[aria-label*="error" i] {
+  color: var(--ef-red) !important;
 }
 
-table,
-tr,
-th,
-td {
-  background: transparent !important;
-  color: var(--everforest-fg) !important;
-  border-color: var(--everforest-border) !important;
+[role="alert"] {
+  background: rgba(219, 188, 127, 0.095) !important;
+  background-color: rgba(219, 188, 127, 0.095) !important;
+  color: var(--ef-yellow) !important;
+  border: 1px solid rgba(219, 188, 127, 0.28) !important;
+  border-radius: 10px !important;
 }
 
-tr:hover,
-[class*="row"]:hover {
-  background: rgba(131, 192, 146, 0.08) !important;
+/* everforest-deep-details */
+hr,
+[role="separator"] {
+  background: rgba(157, 169, 160, 0.13) !important;
+  border-color: rgba(157, 169, 160, 0.13) !important;
 }
 
-/* everforest-selection */
+svg {
+  color: var(--ef-grey2) !important;
+}
+
 ::selection {
-  background: rgba(127, 187, 179, 0.38) !important;
-  color: var(--everforest-fg) !important;
+  background: rgba(127, 187, 179, 0.34) !important;
+  color: var(--ef-fg) !important;
 }
 
-/* everforest-scrollbars */
 * {
   scrollbar-width: thin;
-  scrollbar-color: var(--everforest-bg5) var(--everforest-bg-dim);
+  scrollbar-color: var(--ef-bg5) var(--ef-bg-dim);
 }
 
 ::-webkit-scrollbar {
@@ -224,12 +317,12 @@ tr:hover,
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--everforest-bg-dim) !important;
+  background: var(--ef-bg-dim) !important;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--everforest-bg5) !important;
-  border: 2px solid var(--everforest-bg-dim) !important;
+  background: var(--ef-bg5) !important;
+  border: 2px solid var(--ef-bg-dim) !important;
   border-radius: 999px !important;
 }
 
