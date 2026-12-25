@@ -802,31 +802,39 @@ select:focus-visible,
 }
 
 /* everforest-build-number-cleanup */
-/* Remove the number/code pill outlines in dashboard build tables. */
-td:first-child,
+/* Keep table structure intact; only remove borders from build/code pill surfaces. */
 td:first-child > div,
-td:first-child > div > div,
-[role="cell"]:first-child,
+td:nth-child(2) > div,
 [role="cell"]:first-child > div,
-[role="cell"]:first-child > div > div {
+[role="cell"]:nth-child(2) > div,
+td:first-child [style*="56635" i],
+td:nth-child(2) [style*="56635" i],
+[role="cell"]:first-child [style*="56635" i],
+[role="cell"]:nth-child(2) [style*="56635" i] {
   border: none !important;
   border-color: transparent !important;
-  border-radius: 0 !important;
   outline: none !important;
   box-shadow: none !important;
 }
 
-/* Remove any inline/Meta-generated 56635F border from the build and code columns. */
-td:nth-child(1) [style*="56635" i],
-td:nth-child(1) [style*="56635f" i],
-td:nth-child(2) [style*="56635" i],
-td:nth-child(2) [style*="56635f" i],
-[role="cell"]:nth-child(1) [style*="56635" i],
-[role="cell"]:nth-child(1) [style*="56635f" i],
-[role="cell"]:nth-child(2) [style*="56635" i],
-[role="cell"]:nth-child(2) [style*="56635f" i] {
-  border: none !important;
-  border-color: transparent !important;
-  outline: none !important;
-  box-shadow: none !important;
+/* everforest-main-background */
+body,
+body._9l9u,
+html,
+main,
+main > div,
+main section,
+[role="main"] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+}
+
+/* Keep the dashboard chrome slightly darker, as separate Everforest layers. */
+nav,
+nav > div,
+aside,
+aside > div,
+[aria-label="Left nav sidebar section"] {
+  background: #232a2e !important;
+  background-color: #232a2e !important;
 }
