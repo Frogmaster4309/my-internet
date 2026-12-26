@@ -261,3 +261,186 @@ main [role="row"]:nth-child(even) {
   background: rgba(52, 63, 68, 0.18) !important;
   background-color: rgba(52, 63, 68, 0.18) !important;
 }
+
+/* everforest-firefox-final-cascade $ Firefox, Zen, and Gecko-compatible final palette */
+html,
+body,
+body._9l9u,
+body._9l9u[style],
+#mount_0_0_ *,
+[id^="mount_"] {
+  background-image: none !important;
+}
+
+html,
+body,
+body._9l9u,
+[id^="mount_"] {
+  background-color: #2d353b !important;
+  color: #d3c6aa !important;
+}
+
+/* Exact inline Meta blue/charcoal surfaces found in Firefox rendering. */
+[style*="28, 43, 51" i],
+[style*="31, 46, 53" i],
+[style*="52, 72, 84" i],
+[style*="#1c2b33" i],
+[style*="#1f2e35" i] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
+}
+
+/* Meta generated dashboard chrome and content columns. */
+.x6s0dn4.x78zum5.x1qughib,
+.x5jzwa4.x13dflua,
+.x5jzwa4.x13dflua.xxziih7,
+nav,
+nav > div,
+aside,
+aside > div,
+[aria-label="Left nav sidebar section"] {
+  background: #232a2e !important;
+  background-color: #232a2e !important;
+  background-image: none !important;
+}
+
+.x78zum5.xdt5ytf,
+.x78zum5.x1iyjqo2.x193iq5w,
+.x78zum5.x1iyjqo2.x193iq5w.xeaf4i8,
+.x78zum5.x1iyjqo2.x193iq5w.xmz0i5r,
+main,
+main > div,
+main section,
+[role="main"] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
+}
+
+/* App submission, build, and table containers. */
+main table,
+main thead,
+main tbody,
+main tr,
+main [role="table"],
+main [role="rowgroup"],
+main [role="row"] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
+}
+
+main tr:nth-child(even),
+main [role="row"]:nth-child(even) {
+  background: rgba(52, 63, 68, 0.18) !important;
+  background-color: rgba(52, 63, 68, 0.18) !important;
+}
+
+main tr:hover,
+main [role="row"]:hover {
+  background: rgba(131, 192, 146, 0.06) !important;
+  background-color: rgba(131, 192, 146, 0.06) !important;
+}
+
+main th,
+main [role="columnheader"] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  color: #9da9a0 !important;
+  border-bottom: 1px solid rgba(157, 169, 160, 0.14) !important;
+}
+
+/* Text, inputs, and controls. */
+main p,
+main span,
+main label,
+main li,
+main td,
+main [role="cell"] {
+  color: #d3c6aa !important;
+}
+
+main h1,
+main h2,
+main h3,
+main h4,
+main h5,
+main h6,
+main strong,
+main b {
+  color: #d3c6aa !important;
+}
+
+main input,
+main textarea,
+main select,
+main [role="textbox"] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  color: #d3c6aa !important;
+  border: 1px solid #56635f !important;
+}
+
+main button,
+main [role="button"] {
+  background: #343f44 !important;
+  background-color: #343f44 !important;
+  color: #d3c6aa !important;
+  border: 1px solid #56635f !important;
+}
+
+main button:hover,
+main [role="button"]:hover {
+  background: #3d484d !important;
+  background-color: #3d484d !important;
+  color: #83c092 !important;
+  border-color: #83c092 !important;
+}
+
+/* Remove broad build-table surfaces but preserve all text and layout. */
+main td:nth-child(1),
+main td:nth-child(2),
+main [role="cell"]:nth-child(1),
+main [role="cell"]:nth-child(2),
+main td:nth-child(1) *,
+main td:nth-child(2) *,
+main [role="cell"]:nth-child(1) *,
+main [role="cell"]:nth-child(2) * {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  border-width: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Firefox/Zen active navigation only. */
+nav [aria-current="page"],
+nav [aria-selected="true"],
+nav [class*="active" i],
+nav [class*="selected" i] {
+  background: rgba(167, 192, 128, 0.14) !important;
+  background-color: rgba(167, 192, 128, 0.14) !important;
+  background-image: none !important;
+  color: #d3c6aa !important;
+  border-left: 3px solid #a7c080 !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+
+/* Status text accents. */
+main [class*="complete" i],
+main [aria-label*="Complete" i] {
+  color: #a7c080 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+main [class*="draft" i],
+main [class*="Not released" i] {
+  color: #9da9a0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+}
