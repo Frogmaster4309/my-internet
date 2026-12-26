@@ -555,3 +555,127 @@ main [role="cell"]:nth-child(2) * {
   outline: none !important;
   box-shadow: none !important;
 }
+
+/* everforest-waybar-inspired $ compact modules, low saturation, no gradients */
+html,
+body,
+body._9l9u,
+main,
+main > div,
+main section,
+[role="main"] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
+  color: #d3c6aa !important;
+}
+
+header,
+header > div,
+nav,
+nav > div,
+aside,
+aside > div,
+[aria-label="Left nav sidebar section"] {
+  background: #232a2e !important;
+  background-color: #232a2e !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+nav [aria-current="page"],
+nav [aria-selected="true"],
+nav [class*="active" i],
+nav [class*="selected" i],
+.x1y1aw1k.xwib8y2 {
+  background: rgba(52, 63, 68, 0.46) !important;
+  background-color: rgba(52, 63, 68, 0.46) !important;
+  background-image: none !important;
+  color: #d3c6aa !important;
+  border-left: 3px solid #a7c080 !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+
+main [role="article"],
+main [class*="Card" i],
+main [class*="Panel" i] {
+  background: #343f44 !important;
+  background-color: #343f44 !important;
+  background-image: none !important;
+  border: 1px solid rgba(157, 169, 160, 0.12) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+
+main tr,
+main [role="row"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border-bottom: 1px solid rgba(157, 169, 160, 0.08) !important;
+}
+
+main tr:nth-child(even),
+main [role="row"]:nth-child(even) {
+  background: rgba(52, 63, 68, 0.12) !important;
+  background-color: rgba(52, 63, 68, 0.12) !important;
+}
+
+main th,
+main [role="columnheader"] {
+  background: #232a2e !important;
+  background-color: #232a2e !important;
+  color: #9da9a0 !important;
+  border: none !important;
+  border-bottom: 1px solid rgba(157, 169, 160, 0.10) !important;
+}
+
+main td:nth-child(1),
+main td:nth-child(2),
+main [role="cell"]:nth-child(1),
+main [role="cell"]:nth-child(2),
+main td:nth-child(1) *,
+main td:nth-child(2) *,
+main [role="cell"]:nth-child(1) *,
+main [role="cell"]:nth-child(2) * {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+main button,
+main [role="button"] {
+  background: #343f44 !important;
+  background-color: #343f44 !important;
+  color: #d3c6aa !important;
+  border: 1px solid #56635f !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+
+main button:hover,
+main [role="button"]:hover {
+  background: #3d484d !important;
+  background-color: #3d484d !important;
+  color: #83c092 !important;
+  border-color: #83c092 !important;
+}
+
+main p,
+main span,
+main label,
+main li,
+main td,
+main [role="cell"] {
+  color: #d3c6aa !important;
+}
+
+main a,
+main [role="link"] {
+  color: #83c092 !important;
+}
