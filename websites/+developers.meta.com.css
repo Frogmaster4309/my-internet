@@ -60,16 +60,16 @@ tbody {
 
 tr,
 [role="row"] {
-  background: #2d353b !important;
-  background-color: #2d353b !important;
+  background: transparent !important;
+  background-color: transparent !important;
   background-image: none !important;
   border-bottom: 1px solid rgba(157, 169, 160, 0.08) !important;
 }
 
 tr:nth-child(even),
 [role="row"]:nth-child(even) {
-  background: rgba(52, 63, 68, 0.18) !important;
-  background-color: rgba(52, 63, 68, 0.18) !important;
+  background: rgba(52, 63, 68, 0.12) !important;
+  background-color: rgba(52, 63, 68, 0.12) !important;
 }
 
 tr:hover,
@@ -129,9 +129,10 @@ nav [class*="selected" i],
   background: rgba(167, 192, 128, 0.14) !important;
   background-color: rgba(167, 192, 128, 0.14) !important;
   background-image: none !important;
-  color: #a7c080 !important;
+  color: #d3c6aa !important;
   border-left: 3px solid #a7c080 !important;
   border-radius: 8px !important;
+  box-shadow: none !important;
 }
 
 /* Remove green/blue background blocks from status labels. */
