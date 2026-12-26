@@ -700,3 +700,46 @@ main a,
 main [role="link"] {
   color: #83c092 !important;
 }
+
+/* everforest-layout-reset $ no structural restyling */
+section,
+article,
+table,
+thead,
+tbody,
+tr,
+td,
+th,
+[role="table"],
+[role="rowgroup"],
+[role="row"],
+[role="cell"],
+[role="columnheader"] {
+  border-radius: unset !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+nav [aria-current="page"],
+nav [aria-selected="true"],
+nav [class*="active" i],
+nav [class*="selected" i],
+.x1y1aw1k.xwib8y2 {
+  background: var(--waybar-module, #343f44) !important;
+  background-color: var(--waybar-module, #343f44) !important;
+  background-image: none !important;
+  color: #d3c6aa !important;
+  border-left: 3px solid #a7c080 !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+
+button,
+[role="button"],
+input,
+textarea,
+select,
+[role="textbox"] {
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
