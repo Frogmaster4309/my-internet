@@ -220,3 +220,44 @@ svg {
   scrollbar-width: thin;
   scrollbar-color: #56635f var(--everforest-sidebar);
 }
+
+/* everforest-final-build-submission-canvas */
+/* Exact Meta colors: #1C2B33 and #1F2E35 */
+[style*="rgb(28, 43, 51)" i],
+[style*="rgb(31, 46, 53)" i],
+[style*="#1c2b33" i],
+[style*="#1f2e35" i] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
+}
+
+/* Generated build/submission wrappers observed in the live app page. */
+.x78zum5.x1iyjqo2.x193iq5w.xeaf4i8,
+.x78zum5.x1iyjqo2.x193iq5w.xmz0i5r,
+.x78zum5.x1iyjqo2.x193iq5w {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
+}
+
+/* Keep all table/header wrappers on the main Everforest canvas. */
+main table,
+main thead,
+main tbody,
+main tr,
+main [role="table"],
+main [role="rowgroup"],
+main [role="row"],
+main [role="columnheader"] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
+}
+
+/* Alternate row tint is subtle Everforest instead of Meta blue. */
+main tr:nth-child(even),
+main [role="row"]:nth-child(even) {
+  background: rgba(52, 63, 68, 0.18) !important;
+  background-color: rgba(52, 63, 68, 0.18) !important;
+}
