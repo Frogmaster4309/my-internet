@@ -1,30 +1,29 @@
-/* everforest-clean-cascade */
+/* everforest-waybar-palette $ Consistent Waybar-inspired Everforest colors */
 :root {
-  --everforest-canvas: #2d353b !important;
-  --everforest-sidebar: #232a2e !important;
-  --everforest-surface: #343f44 !important;
-  --everforest-surface-hover: #3d484d !important;
-  --everforest-text: #d3c6aa !important;
-  --everforest-muted: #9da9a0 !important;
-  --everforest-border-color: rgba(157, 169, 160, 0.14) !important;
-  --everforest-green: #a7c080 !important;
-  --everforest-aqua: #83c092 !important;
-  --everforest-yellow: #dbbc7f !important;
+  --waybar-bg: #232a2e !important;
+  --waybar-main: #2d353b !important;
+  --waybar-module: #343f44 !important;
+  --waybar-module-hover: #3d484d !important;
+  --waybar-border: #475258 !important;
+  --waybar-text: #d3c6aa !important;
+  --waybar-muted: #9da9a0 !important;
+  --waybar-green: #a7c080 !important;
+  --waybar-aqua: #83c092 !important;
+  --waybar-yellow: #dbbc7f !important;
+  --waybar-red: #e67e80 !important;
 }
 
-/* Main application canvas and header chrome */
 html,
 body,
 body._9l9u,
-body._9l9u[style],
 main,
 main > div,
 main section,
 [role="main"] {
-  background: #2d353b !important;
-  background-color: #2d353b !important;
+  background: var(--waybar-main) !important;
+  background-color: var(--waybar-main) !important;
   background-image: none !important;
-  color: #d3c6aa !important;
+  color: var(--waybar-text) !important;
 }
 
 /* Meta generated chrome surfaces */
@@ -35,10 +34,11 @@ nav > div,
 aside,
 aside > div,
 [aria-label="Left nav sidebar section"] {
-  background: #232a2e !important;
-  background-color: #232a2e !important;
+  background: var(--waybar-bg) !important;
+  background-color: var(--waybar-bg) !important;
   background-image: none !important;
-  border-color: rgba(157, 169, 160, 0.14) !important;
+  border: none !important;
+  box-shadow: none !important;
 }
 
 /* Tables and cards */
@@ -74,16 +74,16 @@ tr:nth-child(even),
 
 tr:hover,
 [role="row"]:hover {
-  background: #343f44 !important;
-  background-color: #343f44 !important;
+  background: var(--waybar-module-hover) !important;
+  background-color: var(--waybar-module-hover) !important;
 }
 
 th,
 [role="columnheader"] {
-  background: #2d353b !important;
-  background-color: #2d353b !important;
-  color: #9da9a0 !important;
-  border-bottom: 1px solid rgba(157, 169, 160, 0.14) !important;
+  background: var(--waybar-bg) !important;
+  background-color: var(--waybar-bg) !important;
+  color: var(--waybar-muted) !important;
+  border: none !important;
 }
 
 /* Clean text hierarchy */
@@ -96,7 +96,7 @@ small,
 span,
 td,
 [role="cell"] {
-  color: #d3c6aa !important;
+  color: var(--waybar-text) !important;
 }
 
 h1,
@@ -107,18 +107,18 @@ h5,
 h6,
 strong,
 b {
-  color: #d3c6aa !important;
+  color: var(--waybar-text) !important;
 }
 
 /* Navigation and links */
 a,
 [role="link"] {
-  color: #83c092 !important;
+  color: var(--waybar-aqua) !important;
 }
 
 a:hover,
 [role="link"]:hover {
-  color: var(--everforest-green) !important;
+  color: var(--waybar-green) !important;
 }
 
 nav [aria-current="page"],
@@ -126,22 +126,21 @@ nav [aria-selected="true"],
 nav [class*="active" i],
 nav [class*="selected" i],
 [aria-current="page"] {
-  background: rgba(167, 192, 128, 0.14) !important;
-  background-color: rgba(167, 192, 128, 0.14) !important;
+  background: var(--waybar-module) !important;
+  background-color: var(--waybar-module) !important;
   background-image: none !important;
-  color: #d3c6aa !important;
-  border-left: 3px solid #a7c080 !important;
-  border-radius: 8px !important;
+  color: var(--waybar-text) !important;
+  border-left: 3px solid var(--waybar-green) !important;
+  border-radius: 6px !important;
   box-shadow: none !important;
 }
 
 /* Remove green/blue background blocks from status labels. */
 [class*="complete" i],
 [aria-label*="Complete" i] {
-  color: #a7c080 !important;
+  color: var(--waybar-green) !important;
   background: transparent !important;
   background-color: transparent !important;
-  background-image: none !important;
 }
 
 [class*="draft" i] {
@@ -152,7 +151,14 @@ nav [class*="selected" i],
 
 [class*="beta" i],
 [class*="warning" i] {
-  color: #dbbc7f !important;
+  color: var(--waybar-yellow) !important;
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+[class*="error" i],
+[class*="danger" i] {
+  color: var(--waybar-red) !important;
   background: transparent !important;
   background-color: transparent !important;
 }
@@ -162,34 +168,45 @@ input,
 textarea,
 select,
 [role="textbox"] {
-  background: #2d353b !important;
-  background-color: #2d353b !important;
-  color: #d3c6aa !important;
-  border: 1px solid #56635f !important;
+  background: var(--waybar-main) !important;
+  background-color: var(--waybar-main) !important;
+  color: var(--waybar-text) !important;
+  border: 1px solid var(--waybar-border) !important;
+  border-radius: 6px !important;
 }
 
 button,
 [role="button"] {
-  background: #343f44 !important;
-  background-color: #343f44 !important;
-  color: #d3c6aa !important;
-  border: 1px solid #56635f !important;
+  background: var(--waybar-module) !important;
+  background-color: var(--waybar-module) !important;
+  color: var(--waybar-text) !important;
+  border: 1px solid var(--waybar-border) !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
 }
 
 button:hover,
 [role="button"]:hover {
-  background: #3d484d !important;
-  background-color: #3d484d !important;
-  color: #83c092 !important;
-  border-color: #83c092 !important;
+  background: var(--waybar-module-hover) !important;
+  background-color: var(--waybar-module-hover) !important;
+  color: var(--waybar-green) !important;
+  border-color: var(--waybar-green) !important;
 }
 
 button:not(:disabled)[type="submit"],
 button:not(:disabled)[class*="primary" i] {
-  background: #a7c080 !important;
-  background-color: #a7c080 !important;
-  color: #232a2e !important;
-  border: 1px solid #a7c080 !important;
+  background: var(--waybar-green) !important;
+  background-color: var(--waybar-green) !important;
+  color: var(--waybar-bg) !important;
+  border: 1px solid var(--waybar-green) !important;
+}
+
+button:disabled {
+  background: var(--waybar-module) !important;
+  background-color: var(--waybar-module) !important;
+  color: var(--waybar-muted) !important;
+  border: 1px solid var(--waybar-border) !important;
+  opacity: 0.55 !important;
 }
 
 /* Build/code columns stay completely flat. */
@@ -218,7 +235,7 @@ svg {
 
 * {
   scrollbar-width: thin;
-  scrollbar-color: #56635f var(--everforest-sidebar);
+  scrollbar-color: var(--waybar-border) var(--waybar-bg);
 }
 
 /* everforest-final-build-submission-canvas */
@@ -422,19 +439,19 @@ nav [aria-current="page"],
 nav [aria-selected="true"],
 nav [class*="active" i],
 nav [class*="selected" i] {
-  background: rgba(167, 192, 128, 0.14) !important;
-  background-color: rgba(167, 192, 128, 0.14) !important;
+  background: var(--waybar-module) !important;
+  background-color: var(--waybar-module) !important;
   background-image: none !important;
-  color: #d3c6aa !important;
-  border-left: 3px solid #a7c080 !important;
-  border-radius: 8px !important;
+  color: var(--waybar-text) !important;
+  border-left: 3px solid var(--waybar-green) !important;
+  border-radius: 6px !important;
   box-shadow: none !important;
 }
 
 /* Status text accents. */
 main [class*="complete" i],
 main [aria-label*="Complete" i] {
-  color: #a7c080 !important;
+  color: var(--waybar-green) !important;
   background: transparent !important;
   background-color: transparent !important;
 }
@@ -471,7 +488,8 @@ aside > div,
   background: #232a2e !important;
   background-color: #232a2e !important;
   background-image: none !important;
-  border-color: rgba(157, 169, 160, 0.14) !important;
+  border: none !important;
+  box-shadow: none !important;
 }
 
 [style*="28, 43, 51" i],
@@ -600,12 +618,15 @@ nav [class*="selected" i],
 
 main [role="article"],
 main [class*="Card" i],
-main [class*="Panel" i] {
+main [class*="card" i],
+main [class*="Panel" i],
+main [class*="panel" i],
+main [role="dialog"] {
   background: #343f44 !important;
   background-color: #343f44 !important;
   background-image: none !important;
   border: 1px solid rgba(157, 169, 160, 0.12) !important;
-  border-radius: 8px !important;
+  border-radius: 6px !important;
   box-shadow: none !important;
 }
 
