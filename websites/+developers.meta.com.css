@@ -21,8 +21,8 @@ main,
 main > div,
 main section,
 [role="main"] {
-  background: #232a2e !important;
-  background-color: #232a2e !important;
+  background: #2d353b !important;
+  background-color: #2d353b !important;
   background-image: none !important;
   color: #d3c6aa !important;
 }
@@ -232,6 +232,7 @@ svg {
   background-image: none !important;
 }
 
+
 /* Generated build/submission wrappers observed in the live app page. */
 .x78zum5.x1iyjqo2.x193iq5w.xeaf4i8,
 .x78zum5.x1iyjqo2.x193iq5w.xmz0i5r,
@@ -284,8 +285,8 @@ body._9l9u,
 [style*="28, 43, 51" i],
 [style*="31, 46, 53" i],
 [style*="52, 72, 84" i],
-[style*="#1c2b33" i],
-[style*="#1f2e35" i] {
+[style*="28,43,51" i],
+[style*="31,46,53" i] {
   background: #2d353b !important;
   background-color: #2d353b !important;
   background-image: none !important;
@@ -443,4 +444,114 @@ main [class*="Not released" i] {
   color: #9da9a0 !important;
   background: transparent !important;
   background-color: transparent !important;
+}
+
+/* everforest-release-final */
+html,
+body,
+body._9l9u,
+body._9l9u[style],
+main,
+main > div,
+main section,
+[role="main"] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
+  color: #d3c6aa !important;
+}
+
+header,
+header > div,
+nav,
+nav > div,
+aside,
+aside > div,
+[aria-label="Left nav sidebar section"] {
+  background: #232a2e !important;
+  background-color: #232a2e !important;
+  background-image: none !important;
+  border-color: rgba(157, 169, 160, 0.14) !important;
+}
+
+[style*="28, 43, 51" i],
+[style*="31, 46, 53" i],
+[style*="52, 72, 84" i],
+[style*="28,43,51" i],
+[style*="31,46,53" i] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
+}
+
+main table,
+main thead,
+main tbody,
+main tr,
+main [role="table"],
+main [role="rowgroup"],
+main [role="row"] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
+}
+
+main tr:nth-child(even),
+main [role="row"]:nth-child(even) {
+  background: rgba(52, 63, 68, 0.18) !important;
+  background-color: rgba(52, 63, 68, 0.18) !important;
+}
+
+main p,
+main span,
+main label,
+main li,
+main td,
+main [role="cell"] {
+  color: #d3c6aa !important;
+}
+
+main h1,
+main h2,
+main h3,
+main h4,
+main h5,
+main h6,
+main strong,
+main b {
+  color: #d3c6aa !important;
+}
+
+main input,
+main textarea,
+main select,
+main [role="textbox"] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  color: #d3c6aa !important;
+  border: 1px solid #56635f !important;
+}
+
+main button,
+main [role="button"] {
+  background: #343f44 !important;
+  background-color: #343f44 !important;
+  color: #d3c6aa !important;
+  border: 1px solid #56635f !important;
+}
+
+main td:nth-child(1),
+main td:nth-child(2),
+main [role="cell"]:nth-child(1),
+main [role="cell"]:nth-child(2),
+main td:nth-child(1) *,
+main td:nth-child(2) *,
+main [role="cell"]:nth-child(1) *,
+main [role="cell"]:nth-child(2) * {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
 }
