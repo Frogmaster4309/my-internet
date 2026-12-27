@@ -979,3 +979,119 @@ button:disabled {
   background: transparent !important;
   background-color: transparent !important;
 }
+
+/* everforest-remove-outlines-and-1c2b33 */
+/* No green outlines or borders on generated dashboard surfaces. */
+nav [aria-current="page"],
+nav [aria-selected="true"],
+nav [class*="active" i],
+nav [class*="selected" i],
+.x1y1aw1k.xwib8y2,
+button,
+[role="button"],
+input,
+textarea,
+select,
+[role="textbox"] {
+  border: none !important;
+  border-width: 0 !important;
+  border-color: transparent !important;
+  border-left: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+button,
+[role="button"] {
+  background: #343f44 !important;
+  background-color: #343f44 !important;
+  color: #d3c6aa !important;
+  border-radius: 6px !important;
+}
+
+button:hover,
+[role="button"]:hover {
+  background: #3d484d !important;
+  background-color: #3d484d !important;
+  color: #d3c6aa !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+nav [aria-current="page"],
+nav [aria-selected="true"] {
+  background: #343f44 !important;
+  background-color: #343f44 !important;
+  background-image: none !important;
+  color: #d3c6aa !important;
+}
+
+/* Replace exact #1C2B33 / rgb(28,43,51) and similar wrappers. */
+[style*="28, 43, 51" i],
+[style*="28,43,51" i],
+[style*="#1c2b33" i],
+[style*="1c2b33" i],
+[style*="rgb(28,43,51)" i],
+[style*="rgb(28, 43, 51)" i] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
+}
+
+html,
+body,
+body._9l9u,
+main,
+main > div,
+main section,
+[role="main"] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
+}
+
+header,
+header > div,
+nav,
+nav > div,
+aside,
+aside > div,
+[aria-label="Left nav sidebar section"] {
+  background: #232a2e !important;
+  background-color: #232a2e !important;
+  background-image: none !important;
+}
+
+/* Flat table headers and no green or blue row outlines. */
+table,
+thead,
+tbody,
+tr,
+th,
+td,
+[role="table"],
+[role="rowgroup"],
+[role="row"],
+[role="columnheader"],
+[role="cell"] {
+  background-image: none !important;
+  border: none !important;
+  border-width: 0 !important;
+  border-color: transparent !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+th,
+[role="columnheader"] {
+  background: #232a2e !important;
+  background-color: #232a2e !important;
+  color: #9da9a0 !important;
+}
+
+tr:nth-child(even),
+[role="row"]:nth-child(even) {
+  background: rgba(52, 63, 68, 0.10) !important;
+  background-color: rgba(52, 63, 68, 0.10) !important;
+}
