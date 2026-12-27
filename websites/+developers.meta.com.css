@@ -812,122 +812,25 @@ tr:nth-child(even),
   background-color: rgba(52, 63, 68, 0.10) !important;
 }
 
-th,
-[role="columnheader"] {
-  background: #2d353b !important;
-  background-color: #2d353b !important;
-  color: #9da9a0 !important;
-}
-
-body,
-p,
-span,
-label,
-li,
-dt,
-dd,
-small,
-td,
-[role="cell"] {
-  color: #d3c6aa !important;
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-strong,
-b {
-  color: #d3c6aa !important;
-}
-
-button,
-[role="button"] {
-  background: #343f44 !important;
-  background-color: #343f44 !important;
-  color: #d3c6aa !important;
-  border: 1px solid #475258 !important;
-  border-radius: 6px !important;
-  box-shadow: none !important;
-}
-
-button:hover,
-[role="button"]:hover {
-  background: #3d484d !important;
-  background-color: #3d484d !important;
-  color: #83c092 !important;
-  border-color: #83c092 !important;
-}
-
-input,
-textarea,
-select,
-[role="textbox"] {
-  background: #2d353b !important;
-  background-color: #2d353b !important;
-  color: #d3c6aa !important;
-  border: 1px solid #475258 !important;
-  border-radius: 6px !important;
-}
-
-a,
-[role="link"] {
-  color: #83c092 !important;
-}
-
-/* everforest-default-surface-cleanup */
-/* Remaining Meta generated blue and neutral surfaces. */
-[style*="28, 43, 51" i],
-[style*="31, 46, 53" i],
-[style*="52, 72, 84" i],
-[style*="28,43,51" i],
-[style*="31,46,53" i],
-[style*="52,72,84" i] {
+/* everforest-submission-table-cleanup */
+/* Main submission/build table canvas. */
+main table,
+main thead,
+main tbody,
+main tr,
+main [role="table"],
+main [role="rowgroup"],
+main [role="row"] {
   background: #2d353b !important;
   background-color: #2d353b !important;
   background-image: none !important;
 }
 
-[style*="35, 42, 46" i],
-[style*="35,42,46" i],
-[style*="52, 63, 68" i],
-[style*="52,63,68" i] {
-  background: #343f44 !important;
-  background-color: #343f44 !important;
-  background-image: none !important;
-}
-
-/* Header/search and utility controls. */
-header,
-header > div,
-input[placeholder="Search for pages or documentation"] {
-  background: #232a2e !important;
-  background-color: #232a2e !important;
-  background-image: none !important;
-}
-
-/* App/product cards and submission/build panels retain their layout. */
-main [role="article"],
-main [class*="Card" i],
-main [class*="card" i],
-main [class*="Panel" i],
-main [class*="panel" i],
-main [role="dialog"] {
-  background: #343f44 !important;
-  background-color: #343f44 !important;
-  background-image: none !important;
-  border: 1px solid rgba(157, 169, 160, 0.12) !important;
-  box-shadow: none !important;
-}
-
-/* Table headers, hover rows, and separators. */
-main th,
-main [role="columnheader"] {
-  background: #232a2e !important;
-  background-color: #232a2e !important;
-  color: #9da9a0 !important;
+/* Subtle alternate rows, matching the rest of the Everforest dashboard. */
+main tr:nth-child(even),
+main [role="row"]:nth-child(even) {
+  background: rgba(52, 63, 68, 0.14) !important;
+  background-color: rgba(52, 63, 68, 0.14) !important;
 }
 
 main tr:hover,
@@ -936,162 +839,53 @@ main [role="row"]:hover {
   background-color: #343f44 !important;
 }
 
-hr,
-[role="separator"] {
-  background: rgba(157, 169, 160, 0.12) !important;
-  border-color: rgba(157, 169, 160, 0.12) !important;
+/* Submission table headers. */
+main th,
+main [role="columnheader"] {
+  background: #232a2e !important;
+  background-color: #232a2e !important;
+  color: #d3c6aa !important;
+  border: none !important;
+  border-bottom: 1px solid rgba(157, 169, 160, 0.10) !important;
 }
 
-/* Primary, secondary, and disabled controls. */
-button:not(:disabled)[type="submit"],
-button:not(:disabled)[class*="primary" i] {
-  background: #a7c080 !important;
-  background-color: #a7c080 !important;
-  color: #232a2e !important;
-  border: 1px solid #a7c080 !important;
+/* Exact default blue/charcoal wrappers visible in submission tables. */
+[style*="28, 43, 51" i],
+[style*="28,43,51" i],
+[style*="31, 46, 53" i],
+[style*="31,46,53" i],
+[style*="52, 72, 84" i],
+[style*="52,72,84" i],
+[style*="#1c2b33" i],
+[style*="#1f2e35" i] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
 }
 
-button:disabled {
-  background: #3d484d !important;
-  background-color: #3d484d !important;
-  color: #859289 !important;
-  border: 1px solid #4f5b58 !important;
+/* Keep table text and status accents Everforest. */
+main td,
+main th,
+main [role="cell"],
+main [role="columnheader"] {
+  color: #d3c6aa !important;
 }
 
-/* Status labels remain text-only. */
-[class*="complete" i],
-[aria-label*="Complete" i] {
+main [class*="complete" i],
+main [aria-label*="Complete" i] {
   color: #a7c080 !important;
   background: transparent !important;
   background-color: transparent !important;
 }
 
-[class*="draft" i],
-[class*="Not released" i] {
-  color: #9da9a0 !important;
-  background: transparent !important;
-  background-color: transparent !important;
-}
-
-[class*="beta" i],
-[class*="warning" i] {
-  color: #dbbc7f !important;
-  background: transparent !important;
-  background-color: transparent !important;
-}
-
-/* everforest-remove-outlines-and-1c2b33 */
-/* No green outlines or borders on generated dashboard surfaces. */
-nav [aria-current="page"],
-nav [aria-selected="true"],
-nav [class*="active" i],
-nav [class*="selected" i],
-.x1y1aw1k.xwib8y2,
-button,
-[role="button"],
-input,
-textarea,
-select,
-[role="textbox"] {
-  border: none !important;
-  border-width: 0 !important;
-  border-color: transparent !important;
-  border-left: none !important;
-  outline: none !important;
-  box-shadow: none !important;
-}
-
-button,
-[role="button"] {
-  background: #343f44 !important;
-  background-color: #343f44 !important;
-  color: #d3c6aa !important;
-  border-radius: 6px !important;
-}
-
-button:hover,
-[role="button"]:hover {
-  background: #3d484d !important;
-  background-color: #3d484d !important;
-  color: #d3c6aa !important;
-  border: none !important;
-  outline: none !important;
-  box-shadow: none !important;
-}
-
-nav [aria-current="page"],
-nav [aria-selected="true"] {
-  background: #343f44 !important;
-  background-color: #343f44 !important;
-  background-image: none !important;
-  color: #d3c6aa !important;
-}
-
-/* Replace exact #1C2B33 / rgb(28,43,51) and similar wrappers. */
-[style*="28, 43, 51" i],
-[style*="28,43,51" i],
-[style*="#1c2b33" i],
-[style*="1c2b33" i],
-[style*="rgb(28,43,51)" i],
-[style*="rgb(28, 43, 51)" i] {
-  background: #2d353b !important;
-  background-color: #2d353b !important;
-  background-image: none !important;
-}
-
-html,
-body,
-body._9l9u,
-main,
-main > div,
-main section,
-[role="main"] {
-  background: #2d353b !important;
-  background-color: #2d353b !important;
-  background-image: none !important;
-}
-
-header,
-header > div,
-nav,
-nav > div,
-aside,
-aside > div,
-[aria-label="Left nav sidebar section"] {
-  background: #232a2e !important;
-  background-color: #232a2e !important;
-  background-image: none !important;
-}
-
-/* Flat table headers and no green or blue row outlines. */
-table,
-thead,
-tbody,
-tr,
-th,
-td,
-[role="table"],
-[role="rowgroup"],
-[role="row"],
-[role="columnheader"],
-[role="cell"] {
-  background-image: none !important;
+/* Remove borders and outlines from the build/code and table wrapper columns. */
+main td,
+main th,
+main [role="cell"],
+main [role="columnheader"] {
   border: none !important;
   border-width: 0 !important;
   border-color: transparent !important;
   outline: none !important;
   box-shadow: none !important;
-}
-
-th,
-[role="columnheader"] {
-  background: #232a2e !important;
-  background-color: #232a2e !important;
-  color: #9da9a0 !important;
-}
-
-tr:nth-child(even),
-[role="row"]:nth-child(even) {
-  background: rgba(52, 63, 68, 0.10) !important;
-  background-color: rgba(52, 63, 68, 0.10) !important;
 }
