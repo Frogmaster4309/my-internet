@@ -495,10 +495,11 @@ aside > div,
 }
 
 [style*="28, 43, 51" i],
-[style*="31, 46, 53" i],
-[style*="52, 72, 84" i],
 [style*="28,43,51" i],
-[style*="31,46,53" i] {
+[style*="31, 46, 53" i],
+[style*="31,46,53" i],
+[style*="#1c2b33" i],
+[style*="#1f2e35" i] {
   background: #2d353b !important;
   background-color: #2d353b !important;
   background-image: none !important;
@@ -937,4 +938,148 @@ main tr:nth-child(even),
 main [role="row"]:nth-child(even) {
   background: rgba(52, 63, 68, 0.10) !important;
   background-color: rgba(52, 63, 68, 0.10) !important;
+}
+
+/* everforest-clean-final-reset $ preserve layout, replace only colors and outlines */
+html,
+body,
+body._9l9u,
+main,
+main > div,
+main section,
+[role="main"] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
+  color: #d3c6aa !important;
+}
+
+header,
+header > div,
+nav,
+nav > div,
+aside,
+aside > div,
+[aria-label="Left nav sidebar section"] {
+  background: #232a2e !important;
+  background-color: #232a2e !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+[style*="28, 43, 51" i],
+[style*="28,43,51" i],
+[style*="31, 46, 53" i],
+[style*="31,46,53" i],
+[style*="#1c2b33" i],
+[style*="#1f2e35" i] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
+}
+
+th,
+[role="columnheader"] {
+  background: #232a2e !important;
+  background-color: #232a2e !important;
+  color: #9da9a0 !important;
+}
+
+tr,
+[role="row"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+tr:nth-child(even),
+[role="row"]:nth-child(even) {
+  background: rgba(52, 63, 68, 0.12) !important;
+  background-color: rgba(52, 63, 68, 0.12) !important;
+}
+
+p,
+span,
+label,
+li,
+dt,
+dd,
+small,
+td,
+[role="cell"] {
+  color: #d3c6aa !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+strong,
+b {
+  color: #d3c6aa !important;
+}
+
+nav [aria-current="page"] {
+  background: #343f44 !important;
+  background-color: #343f44 !important;
+  background-image: none !important;
+  color: #d3c6aa !important;
+  border: none !important;
+  border-left: 2px solid #a7c080 !important;
+  box-shadow: none !important;
+}
+
+button,
+[role="button"] {
+  background: #343f44 !important;
+  background-color: #343f44 !important;
+  color: #d3c6aa !important;
+  border: 1px solid #475258 !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+
+button:hover,
+[role="button"]:hover {
+  background: #3d484d !important;
+  background-color: #3d484d !important;
+  color: #d3c6aa !important;
+  border-color: #475258 !important;
+  box-shadow: none !important;
+}
+
+input,
+textarea,
+select,
+[role="textbox"] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  color: #d3c6aa !important;
+  border: 1px solid #475258 !important;
+}
+
+a,
+[role="link"] {
+  color: #83c092 !important;
+}
+
+table,
+thead,
+tbody,
+tr,
+th,
+td,
+[role="table"],
+[role="rowgroup"],
+[role="row"],
+[role="columnheader"],
+[role="cell"] {
+  border: none !important;
+  border-width: 0 !important;
+  border-color: transparent !important;
+  outline: none !important;
+  box-shadow: none !important;
 }
