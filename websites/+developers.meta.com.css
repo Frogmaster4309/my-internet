@@ -889,3 +889,52 @@ main [role="columnheader"] {
   outline: none !important;
   box-shadow: none !important;
 }
+
+/* everforest-remove-all-submission-table-lines */
+main table,
+main thead,
+main tbody,
+main tr,
+main th,
+main td,
+main [role="table"],
+main [role="rowgroup"],
+main [role="row"],
+main [role="columnheader"],
+main [role="cell"] {
+  border: none !important;
+  border-width: 0 !important;
+  border-color: transparent !important;
+  border-style: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+main table *,
+main [role="table"] * {
+  border: none !important;
+  border-width: 0 !important;
+  border-color: transparent !important;
+  border-style: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Submission table exact background replacement. */
+main table,
+main thead,
+main tbody,
+main tr,
+main [role="table"],
+main [role="rowgroup"],
+main [role="row"] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
+}
+
+main tr:nth-child(even),
+main [role="row"]:nth-child(even) {
+  background: rgba(52, 63, 68, 0.10) !important;
+  background-color: rgba(52, 63, 68, 0.10) !important;
+}
