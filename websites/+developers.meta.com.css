@@ -877,6 +877,88 @@ a,
   color: #83c092 !important;
 }
 
+/* everforest-default-surface-cleanup */
+/* Remaining Meta generated blue and neutral surfaces. */
+[style*="28, 43, 51" i],
+[style*="31, 46, 53" i],
+[style*="52, 72, 84" i],
+[style*="28,43,51" i],
+[style*="31,46,53" i],
+[style*="52,72,84" i] {
+  background: #2d353b !important;
+  background-color: #2d353b !important;
+  background-image: none !important;
+}
+
+[style*="35, 42, 46" i],
+[style*="35,42,46" i],
+[style*="52, 63, 68" i],
+[style*="52,63,68" i] {
+  background: #343f44 !important;
+  background-color: #343f44 !important;
+  background-image: none !important;
+}
+
+/* Header/search and utility controls. */
+header,
+header > div,
+input[placeholder="Search for pages or documentation"] {
+  background: #232a2e !important;
+  background-color: #232a2e !important;
+  background-image: none !important;
+}
+
+/* App/product cards and submission/build panels retain their layout. */
+main [role="article"],
+main [class*="Card" i],
+main [class*="card" i],
+main [class*="Panel" i],
+main [class*="panel" i],
+main [role="dialog"] {
+  background: #343f44 !important;
+  background-color: #343f44 !important;
+  background-image: none !important;
+  border: 1px solid rgba(157, 169, 160, 0.12) !important;
+  box-shadow: none !important;
+}
+
+/* Table headers, hover rows, and separators. */
+main th,
+main [role="columnheader"] {
+  background: #232a2e !important;
+  background-color: #232a2e !important;
+  color: #9da9a0 !important;
+}
+
+main tr:hover,
+main [role="row"]:hover {
+  background: #343f44 !important;
+  background-color: #343f44 !important;
+}
+
+hr,
+[role="separator"] {
+  background: rgba(157, 169, 160, 0.12) !important;
+  border-color: rgba(157, 169, 160, 0.12) !important;
+}
+
+/* Primary, secondary, and disabled controls. */
+button:not(:disabled)[type="submit"],
+button:not(:disabled)[class*="primary" i] {
+  background: #a7c080 !important;
+  background-color: #a7c080 !important;
+  color: #232a2e !important;
+  border: 1px solid #a7c080 !important;
+}
+
+button:disabled {
+  background: #3d484d !important;
+  background-color: #3d484d !important;
+  color: #859289 !important;
+  border: 1px solid #4f5b58 !important;
+}
+
+/* Status labels remain text-only. */
 [class*="complete" i],
 [aria-label*="Complete" i] {
   color: #a7c080 !important;
@@ -884,16 +966,16 @@ a,
   background-color: transparent !important;
 }
 
-/* Never treat generated wrappers as navigation or panels. */
-.x1y1aw1k.xwib8y2,
-nav [class*="active" i]:not([aria-current="page"]),
-nav [class*="selected" i]:not([aria-selected="true"]),
-.xh8yej3.x5yr21d {
+[class*="draft" i],
+[class*="Not released" i] {
+  color: #9da9a0 !important;
   background: transparent !important;
   background-color: transparent !important;
-  background-image: none !important;
-  border: none !important;
-  border-left: none !important;
-  border-radius: 0 !important;
-  box-shadow: none !important;
+}
+
+[class*="beta" i],
+[class*="warning" i] {
+  color: #dbbc7f !important;
+  background: transparent !important;
+  background-color: transparent !important;
 }
